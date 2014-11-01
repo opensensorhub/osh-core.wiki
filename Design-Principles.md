@@ -6,7 +6,7 @@ SensorHub is designed around a generic bus through which transits all events com
 
 SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [Java ME](http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html)).
 
-## The bus
+## The Event Bus
 
 All data sent through the bus is described using the [SWE Common Data Model](http://www.opengeospatial.org/standards/swecommon) so that each message is auto-describing and can be decoded by any sub-function connected to it.
 
