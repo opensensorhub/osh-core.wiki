@@ -1,15 +1,6 @@
-# Background #
-
-Some building blocks for !SensorHub already exist in other open source projects:
-  * SWE Common data model implementation: http://github.com/sensiasoft/lib-swe-common
-  * SensorML processing engine:http://github.com/sensiasoft/lib-sensorml
-  * OGC web service framework: http://github.com/sensiasoft/lib-ows
-
-
 # Roadmap
 
 The following steps are planned for the next releases of !SensorHub :
-
 
 ## Release 0.5, 11/2014
 
@@ -31,7 +22,7 @@ The following steps are planned for the next releases of !SensorHub :
 ## Release 0.6, 12/2014
 
 | *Activity* | *Status* |
-| ---------- | -------- |
+| ---------------------------------------------- | -------- |
 | SOS 2.0 web service | Started |
 | SPS 2.0 web service | Started |
 | SensorML 2.0 implementation (configuration & inheritance) | Started |
