@@ -4,15 +4,15 @@
 
 ![Event Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus.png "Event Bus")
 
-!SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html Java ME]).
+!SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [Java ME](http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html)).
 
 ## The bus
 
-All data sent through the bus is described using the [http://www.opengeospatial.org/standards/swecommon SWE Common Data Model] so that each message is auto-describing and can be decoded by any sub-function connected to it.
+All data sent through the bus is described using the [SWE Common Data Model](http://www.opengeospatial.org/standards/swecommon) so that each message is auto-describing and can be decoded by any sub-function connected to it.
 
 The persistence engine is also connected to the bus and can archive the desired messages (data, commands, status info, etc...).
 
-Web services that use real-time data are also connected to the bus and can distribute any data through standard web interfaces such as the [http://www.opengeospatial.org/standards/sos Sensor Observation Service] from OGC.
+Web services that use real-time data are also connected to the bus and can distribute any data through standard web interfaces such as the [Sensor Observation Service](http://www.opengeospatial.org/standards/sos) from OGC.
 
 
 ## Sensor Drivers
@@ -40,34 +40,31 @@ In both cases, the database schema used is generic and can be used to store any 
 The administration console allows the user to select what messages are to be stored and how (i.e. table name, what indexes should be created, etc.).
 
 
-<br/>
-== Web Service Modules ==
+## Web Service Modules
 
 Web services can be developed and connected to other !SensorHub modules to provide remote access to the different functions. !SensorHub software already contains useful OGC services designed to communicate bi-directionnally with the connected sensors:
 
-  * [http://www.opengeospatial.org/standards/sos The Sensor Observation Service (SOS)] is connected to the bus and to the persistent storage and allows retrieval of historical data as well as real-time data measurements.
+  * [The Sensor Observation Service (SOS)](http://www.opengeospatial.org/standards/sos) is connected to the bus and to the persistent storage and allows retrieval of historical data as well as real-time data measurements.
 
-  * [http://www.opengeospatial.org/standards/sps The Sensor Planning Service (SPS)] is connected to the bus and allows to send commands to the connected sensor.
+  * [The Sensor Planning Service (SPS)](http://www.opengeospatial.org/standards/sps) is connected to the bus and allows to send commands to the connected sensor.
 
-  * A simple [http://www.opengeospatial.org/standards/wfs Web Feature Service] is connected to the sensor registry and allows one to retrieve the full SensorML descriptions of all connected sensors as well as simplified features containing only the name and location of the sensors for display on a map.
+  * A simple [Web Feature Service (WFS)](http://www.opengeospatial.org/standards/wfs) is connected to the sensor registry and allows one to retrieve the full SensorML descriptions of all connected sensors as well as simplified features containing only the name and location of the sensors for display on a map.
 
 All web services are configurable through the administration web interface but most of the configuration is extracted automatically from the !SensorML description of the sensors. The user mainly selects what sensor outputs should be exposed through SOS and/or what sensor parameters should be able to receive commands from SPS.
 
 
-<br/>
-== Processing Modules ==
+## Processing Modules
 
 The processing module is connected to the bus and the persistent storage and allows deployment of several processing instances that can either process data transiting on the bus (aka event-based or streaming processing) or process data from the storage on-demand (aka on-demand processing).
 
 Process chains can be configured using the !SensorML language so that new algorithms can be easily created without writing any code simply by connecting basic functions in the diagram editor (not currently available). However, the use of !SensorML is not required and one can also write a plain Java plugin compliant with the processing API for implementing a particular algorithm.
 
 
-<br/>
-== Example Configuration ==
+## Example Configuration
 
 The diagram below shows an example configuration with one sensor, one processing module, one storage module, SOS and SPS web services :
 
-<p align='center'>http://sensorhub.googlecode.com/svn/wiki/images/bus_example.png</p>
+![alt text](http://sensorhub.googlecode.com/svn/wiki/images/bus_example.png "Example Bus")
 
   * The sensor is connected via a proper sensor driver that pushes data to the bus as soon as it's available. Full description of the data structure is made available to other module via the sensor API.
 
