@@ -2,7 +2,7 @@
 
 SensorHub is designed around a generic bus through which transits all events coming from and going to the connected sensors. SensorHub drivers convert standard or proprietary sensor/actuators protocols to the SWE common format so that the data can be communicated through the bus and made available to all other SensorHub components.
 
-![Event Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus.png)
+![Event Bus](images/bus.png "Event Bus")
 
 SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [Java ME](http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html)).
 
@@ -64,7 +64,7 @@ Process chains can be configured using the SensorML language so that new algorit
 
 The diagram below shows an example configuration with one sensor, one processing module, one storage module, SOS and SPS web services :
 
-[Example Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus_example.png "Example Bus")
+![Example Bus](images/bus_example.png "Example Bus")
 
   * The sensor is connected via a proper sensor driver that pushes data to the bus as soon as it's available. Full description of the data structure is made available to other module via the sensor API.
 
@@ -77,6 +77,9 @@ The diagram below shows an example configuration with one sensor, one processing
   * The SPS service is used to send commands to the sensor, such as turning the sensor on/off, changing the sampling rate, programming measurement triggers, etc. 
 
 Of course, this is just an example and there are many more ways of configuring SensorHub. In particular, it is possible to :
+
   * Connect several instances of SensorHub via standard OGC services so that one can create a larger network.
+
   * Implement feedback loops so that one sensor can be used to trigger different behavior of another sensor.
+
   * Implement complex processing flows that fuse data from many different sensors
