@@ -1,10 +1,10 @@
 ## Introduction
 
-!SensorHub is designed around a generic bus through which transits all events coming from and going to the connected sensors. !SensorHub drivers convert standard or proprietary sensor/actuators protocols to the SWE common format so that the data can be communicated through the bus and made available to all other !SensorHub components.
+SensorHub is designed around a generic bus through which transits all events coming from and going to the connected sensors. SensorHub drivers convert standard or proprietary sensor/actuators protocols to the SWE common format so that the data can be communicated through the bus and made available to all other SensorHub components.
 
-![Event Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus.png "Event Bus")
+[Event Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus.png "Event Bus")
 
-!SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [Java ME](http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html)).
+SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [Java ME](http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html)).
 
 ## The bus
 
@@ -29,7 +29,7 @@ Both modes can be mixed.
 
 ## Persistence/Storage Modules
 
-The persistence engine is able to store any data that transits on the bus in a persistent storage. A simple API and several storage implementations are provided as part of the !SensorHub software :
+The persistence engine is able to store any data that transits on the bus in a persistent storage. A simple API and several storage implementations are provided as part of the SensorHub software :
 
   * The [PERST](http://www.mcobject.com/perst) based storage uses a pure Java embedded object database which allows very efficient storage of data with a very small footprint (typically for embedded devices). See the [DataPersistencePERST PERST persistence page] for more details.
 
@@ -42,7 +42,7 @@ The administration console allows the user to select what messages are to be sto
 
 ## Web Service Modules
 
-Web services can be developed and connected to other !SensorHub modules to provide remote access to the different functions. !SensorHub software already contains useful OGC services designed to communicate bi-directionnally with the connected sensors:
+Web services can be developed and connected to other SensorHub modules to provide remote access to the different functions. SensorHub software already contains useful OGC services designed to communicate bi-directionnally with the connected sensors:
 
   * [The Sensor Observation Service (SOS)](http://www.opengeospatial.org/standards/sos) is connected to the bus and to the persistent storage and allows retrieval of historical data as well as real-time data measurements.
 
@@ -50,21 +50,21 @@ Web services can be developed and connected to other !SensorHub modules to provi
 
   * A simple [Web Feature Service (WFS)](http://www.opengeospatial.org/standards/wfs) is connected to the sensor registry and allows one to retrieve the full SensorML descriptions of all connected sensors as well as simplified features containing only the name and location of the sensors for display on a map.
 
-All web services are configurable through the administration web interface but most of the configuration is extracted automatically from the !SensorML description of the sensors. The user mainly selects what sensor outputs should be exposed through SOS and/or what sensor parameters should be able to receive commands from SPS.
+All web services are configurable through the administration web interface but most of the configuration is extracted automatically from the SensorML description of the sensors. The user mainly selects what sensor outputs should be exposed through SOS and/or what sensor parameters should be able to receive commands from SPS.
 
 
 ## Processing Modules
 
 The processing module is connected to the bus and the persistent storage and allows deployment of several processing instances that can either process data transiting on the bus (aka event-based or streaming processing) or process data from the storage on-demand (aka on-demand processing).
 
-Process chains can be configured using the !SensorML language so that new algorithms can be easily created without writing any code simply by connecting basic functions in the diagram editor (not currently available). However, the use of !SensorML is not required and one can also write a plain Java plugin compliant with the processing API for implementing a particular algorithm.
+Process chains can be configured using the SensorML language so that new algorithms can be easily created without writing any code simply by connecting basic functions in the diagram editor (not currently available). However, the use of SensorML is not required and one can also write a plain Java plugin compliant with the processing API for implementing a particular algorithm.
 
 
 ## Example Configuration
 
 The diagram below shows an example configuration with one sensor, one processing module, one storage module, SOS and SPS web services :
 
-![alt text](http://sensorhub.googlecode.com/svn/wiki/images/bus_example.png "Example Bus")
+[Example Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus_example.png "Example Bus")
 
   * The sensor is connected via a proper sensor driver that pushes data to the bus as soon as it's available. Full description of the data structure is made available to other module via the sensor API.
 
@@ -76,10 +76,7 @@ The diagram below shows an example configuration with one sensor, one processing
 
   * The SPS service is used to send commands to the sensor, such as turning the sensor on/off, changing the sampling rate, programming measurement triggers, etc. 
 
-Of course, this is just an example and there are many more ways of configuring !SensorHub. In particular, it is possible to :
-
+Of course, this is just an example and there are many more ways of configuring SensorHub. In particular, it is possible to :
   * Connect several instances of SensorHub via standard OGC services so that one can create a larger network.
-
   * Implement feedback loops so that one sensor can be used to trigger different behavior of another sensor.
-
   * Implement complex processing flows that fuse data from many different sensors
