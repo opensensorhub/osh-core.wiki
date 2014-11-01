@@ -5,7 +5,7 @@ The following steps are planned for the next releases of !SensorHub :
 ## Release 0.5, 11/2014
 
 | *Activity* | *Status* |
-| ---------- | -------- |
+| ---------------------------------------------- | -------- |
 | Finish SWE Common 2.0 implementation (optional + nil values) | Started |
 | SensorML 2.0 implementation (core) | Started |
 | Sensor driver API | Started |
@@ -15,7 +15,7 @@ The following steps are planned for the next releases of !SensorHub :
 | Core engine, event framework and module managers | Started | 
 | Initial persistence engine based on PERST | Started |
 | OSGI bundle management | Started |
-| Basic admin web-client | Started (based on Vaadin) |
+| Basic admin web-client (based on Vaadin) | Started |
 | Initial design documentation | Started |
 
 
