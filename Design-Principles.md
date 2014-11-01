@@ -2,7 +2,7 @@
 
 SensorHub is designed around a generic bus through which transits all events coming from and going to the connected sensors. SensorHub drivers convert standard or proprietary sensor/actuators protocols to the SWE common format so that the data can be communicated through the bus and made available to all other SensorHub components.
 
-[Event Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus.png "Event Bus")
+![Event Bus](http://sensorhub.googlecode.com/svn/wiki/images/bus.png)
 
 SensorHub is pure java software but we have plans to release parts of this software in other languages (C++) so that it can be compiled for small devices such as low power micro-controllers (note that more powerful ARM micro-controllers can run the Java version directly, see [Java ME](http://www.oracle.com/us/technologies/java/embedded/micro-edition/overview/index.html)).
 
