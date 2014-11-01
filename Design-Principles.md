@@ -64,7 +64,7 @@ Process chains can be configured using the SensorML language so that new algorit
 
 The diagram below shows an example configuration with one sensor, one processing module, one storage module, SOS and SPS web services :
 
-[Example Bus](images/bus_example.png "Example Bus")
+![Example Bus](images/bus_example.png "Example Bus")
 
   * The sensor is connected via a proper sensor driver that pushes data to the bus as soon as it's available. Full description of the data structure is made available to other module via the sensor API.
 
