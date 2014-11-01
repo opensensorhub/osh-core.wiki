@@ -4,8 +4,8 @@ The following steps are planned for the next releases of !SensorHub :
 
 ## Release 0.5, 11/2014
 
-| *Activity* | *Status* |
-| ---------------------------------------------- | -------- |
+| **Activity** | **Status** |
+| :----------- | ---------- |
 | Finish SWE Common 2.0 implementation (optional + nil values) | Started |
 | SensorML 2.0 implementation (core) | Started |
 | Sensor driver API | Started |
@@ -21,8 +21,8 @@ The following steps are planned for the next releases of !SensorHub :
 
 ## Release 0.6, 12/2014
 
-| *Activity* | *Status* |
-| ---------------------------------------------- | -------- |
+| **Activity** | **Status** |
+| :----------- | ---------- |
 | SOS 2.0 web service | Started |
 | SPS 2.0 web service | Started |
 | SensorML 2.0 implementation (configuration & inheritance) | Started |
@@ -33,8 +33,8 @@ The following steps are planned for the next releases of !SensorHub :
 
 ## Release 1.0, 01/2014
 
-| *Activity* | *Status* |
-| ---------- | -------- |
+| **Activity** | **Status** |
+| :----------- | ---------- |
 | Integration of SensorML processing engine | Started |
 | Web-client for viewing SOS data | - |
 | Web-client for sending commands | - |
@@ -45,14 +45,15 @@ The following steps are planned for the next releases of !SensorHub :
 ## Release 1.1, 02/2015
 
 | *Activity* | *Status* |
-| ---------- | -------- |
+| :--------- | -------- |
 | Web editor for SensorML process chains | - |
 | Monitoring charts for web admin | - |
 
 
 ## Release 2.X, ???
 
-| *Activity* | *Status* |
+| **Activity** | **Status** |
+| :----------- | ---------- |
 | PostgreSQL binding for persistence | - |
 | WFS 2.0 web service | - |
 | Remote code upload for plugins | - |
