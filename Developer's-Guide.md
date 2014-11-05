@@ -18,9 +18,9 @@ Below are the steps to download and build the code using either command line too
 #### Using Command-Line Tools
 
 If you want to build the code and run it on your computer, you'll need the `git` and `maven` programs.
-First clone the code repository locally using the following command:
+To clone the code repository locally, first `cd` in the directory where you want the code to be downloaded and use the following command:
 
-     git clone http://github.com/sensiasoft/sensorhub
+    git clone http://github.com/sensiasoft/sensorhub
 
 This will create a folder called "sensorhub" containing the code of the different Maven modules in your current directory. You can then build the project by launching the following commands:
 
@@ -75,9 +75,31 @@ Don't hesitate to tell us early-on what you're planning to work on. We may be ab
 
 #### Get the latest updates from us
 
-While you're working on your stuff, don't forget to pull changes from the main repository once in a while. That will greatly help us merge your changes into the main branch when we receive your Pull Request.
+While you're working on your stuff, don't forget to pull changes from the main repository once in a while. This will greatly help us merge your changes into the main branch when we receive your Pull Request. You can either do that from command line git or within Eclipse:
 
-For this, follow the steps below:
+##### Using the `git` command
+
+First add a new remote pointing to the *sensiasoft* master branch:
+
+     git remote add upstream http://github.com/sensiasoft/sensorhub
+
+Then pull changes from this remote
+
+     git pull upstream
+
+*Note that you may have to manually merge things with your working copy if you have made conflicting changes.*
+
+##### Using Eclipse
+
+First add a new remote pointing to the *sensiasoft* master branch:
+
+  * Open the "Git Repositories" view (Window -> Show view -> Other -> Git)
+  * Open the "sensorhub" repository, right click on "Remotes" and select "Create Remote"
+  * Enter "upstream" as the remote name, select "Configure fetch" and click "OK"
+  * Click the "Change" button next to the URI text box
+  * Enter http://github.com/sensiasoft/sensorhub as the URI and click "Finish"
+  * Click "Save"
+   
 
 #### Push your changes to your own repo
 
@@ -95,7 +117,7 @@ and then push them to your remote GitHub repository:
 
 (Please see the [git online documentation](http://git-scm.com/book/en/v2) for more details and other ways to use git)
 
-##### Eclipse
+##### Using Eclipse
 
 Within Eclipse, follow these steps:
 
