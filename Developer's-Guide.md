@@ -40,8 +40,14 @@ We provide Eclipse project configuration directly from the repository so it is t
   * In the Package Explorer, right click and select "Import" from the popup menu
   * Open the "Git" category, select "Projects from Git" and click "Next"
   * Select "Clone URI" and click "Next"
-  * In the "URI" text box, enter the URL of the sensorhub repository "https://github.com/sensiasoft/sensorhub.git"
-  * 
+  * In the "URI" text box, enter the URL of the sensorhub repository https://github.com/sensiasoft/sensorhub.git and click "Next"
+  * Leave "master" selected and click "Next"
+  * You can leave the Directory settings as-is on this page or change it to the location of your choice (Note that the Egit manual discourages cloning directly in the Eclipse workspace for performance reasons, however we haven't had any issue doing this with the sensorhub code base. If you want to do like us, change the "Directory" to points directly to a sub-directory of your Eclipse workspace, for instance, "/home/user/workspace/sensorhub")
+  * Select "Clone submodules" and click "Next"
+  * After the download is complete, leave "Import existing projects" selected and click "Next"
+  * Leave all projects selected and click "Finish"
+  * All projects should be imported successfully and visible in the "Package Explorer". Everything should compile without error.
+  * If you like to keep your workspace tidy, you can group all the projects we just imported in a single Working Set
 
 
 ## Contribute
@@ -56,7 +62,21 @@ Forking the project this way allows us to incorporate your contribution more eas
 
 ### Clone your own repository
 
-Clone your new Github repository locally by following the steps in the *Download and Build* section using your fork URI instead of the *sensiasoft* branch URI.
+Clone your new Github repository locally by following the steps in the *Download and Build* section using your fork URL instead of the *sensiasoft* branch URL on the "Source Git Repository" wizard page. Don't forget to also input our *login* and *password* on this page.
+
+### Work on something new!
+
+You can then start modifying the code and/or add new modules/features.
+
+Don't hesitate to tell us early on what you're planning to work on. We may be able to point you in the right direction or maybe to somebody who has similar needs than you.
+
+### Get the latest updates from us
+
+While you're working on your stuff, don't forget to pull changes from the main repository once in a while. That will greatly help us merge your changes into the main branch when we receive your Pull Request.
+
+For this, follow the steps below:
+
+
 
 ### Contribute your code
 
