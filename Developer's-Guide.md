@@ -2,15 +2,17 @@ This guide is meant to help you setup a development environment based on the Ecl
 
 Don't forget to send us a Pull Request if you want to contribute your work back to this project. Other users may be interested by your modules and bug fixes! 
 
-Of course, contributing new modules to the community is optional as our license does not prevent proprietary and commercial derived work. However, keep in mind that **if you modify the source files we provide you have to make it available publicly in source form**. 
+Of course, contributing new modules to the community is optional as our license does not prevent proprietary and commercial derived work. However, keep in mind that **if you modify the source files we provide, you must make it available publicly in source form**. 
+
+This page provides instructions for three possible options: exploring the code, downloading and building the software, or contributing software and fixes to the project.
 
 
-## Explore
+## Option 1: Explore
 
 If you just want to explore the code, you can browse the source online right here on Github. Alternatively you can download it to your computer using the git program (please see the next section if you want to do just that).
 
 
-## Download and Build
+## Option 2: Download and Build
 
 Below are the steps to download and build the code using either command line tools or the Eclipse IDE.
 
@@ -53,7 +55,7 @@ We provide Eclipse project configuration directly from the repository so it is t
   * If you like to keep your workspace tidy, you can group all the projects we just imported in a single Working Set
 
 
-## Contribute
+## Option 3: Contribute
 
 If you want to contribute, please follow the following steps:
 
