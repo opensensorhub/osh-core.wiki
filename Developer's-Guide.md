@@ -59,11 +59,11 @@ If you want to contribute, please follow the following steps:
 
 #### Fork the project
 
-The first step is to fork the project by clicking the [Fork](http://help.github.com/articles/fork-a-repo/) button on GitHub. This will clone the original code to your own GitHub account so you can then modify it and/or add to it as you wish.
+The first step is to fork the project by clicking the [Fork](http://help.github.com/articles/fork-a-repo/) button on GitHub. This will clone the original code to your own GitHub account so you can then modify it and/or add to it as you wish. For this you'll need to have a GitHub account (it can be done in 30s using your email address) and log into it.
 
 Forking the project this way allows us to incorporate your contribution more easily to the main development branch, plus it lets us see who everybody is up to even before a pull request is submitted.
 
-#### Clone your own repository
+#### Clone your GitHub repository
 
 Clone your new GitHub repository locally by following the steps in the [Download and Build](#download-and-build) section using your own fork URL (e.g. https://github.com/yourusername/sensorhub) instead of the *sensiasoft* branch URL. Don't forget to also input your *login* and *password* so you can later write to your repository.
 
