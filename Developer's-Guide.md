@@ -133,7 +133,7 @@ If you only want to push your last committed changes to your remote repository:
   * Select "Team -> Push to Upstream" from the popup menu
   * Click OK
 
-Please see [Egit online documentation](http://wiki.eclipse.org/EGit/User_Guide) for more advanced functionality)
+(Please see [Egit online documentation](http://wiki.eclipse.org/EGit/User_Guide) for more advanced functionality)
 
 #### Contribute your code
 
