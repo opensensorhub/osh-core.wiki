@@ -59,19 +59,19 @@ If you want to contribute, please follow the following steps:
 
 #### Fork the project
 
-The first step is to fork the project by clicking the Fork button on GitHub. This will clone the original code to your own GitHub account so you can then modify it and/or add to it as you wish.
+The first step is to fork the project by clicking the [Fork](http://help.github.com/articles/fork-a-repo/) button on GitHub. This will clone the original code to your own GitHub account so you can then modify it and/or add to it as you wish.
 
 Forking the project this way allows us to incorporate your contribution more easily to the main development branch, plus it lets us see who everybody is up to even before a pull request is submitted.
 
 #### Clone your own repository
 
-Clone your new GitHub repository locally by following the steps in the [Download and Build](#download-and-build) section using your fork URL instead of the *sensiasoft* branch URL on the "Source Git Repository" wizard page. Don't forget to also input our *login* and *password* on this page.
+Clone your new GitHub repository locally by following the steps in the [Download and Build](#download-and-build) section using your own fork URL (e.g. https://github.com/yourusername/sensorhub) instead of the *sensiasoft* branch URL. Don't forget to also input your *login* and *password* so you can later write to your repository.
 
 #### Work on something new!
 
-You can then start modifying the code and/or add new modules/features.
+You can then start modifying the code and/or add new modules/features. We don't have coding guidelines yet but try to mimic the code that is already there. Don't forget to include Javadoc especially on public parts of your APIs.
 
-Don't hesitate to tell us early on what you're planning to work on. We may be able to point you in the right direction or maybe to somebody who has similar needs than you.
+Don't hesitate to tell us early-on what you're planning to work on. We may be able to point you in the right direction or maybe to somebody who has similar needs than you.
 
 #### Get the latest updates from us
 
@@ -79,9 +79,44 @@ While you're working on your stuff, don't forget to pull changes from the main r
 
 For this, follow the steps below:
 
+#### Push your changes to your own repo
 
+You can push your changes to your own GitHub repo at any time, even if your code doesn't work yet. Remember this is your own sandbox so you won't mess up anybody else code base. We actually recommend that you do that often since it will provide you a good backup of your work, with full history.
+
+##### Using the `git` command
+
+To do this with git command line tool, first stage and commit your changes locally:
+
+     git commit -am "Your commit message"
+
+and then push them to your remote GitHub repository:
+
+     git push
+
+(Please see the [git online documentation](http://git-scm.com/book/en/v2) for more details and other ways to use git)
+
+##### Eclipse
+
+Within Eclipse, follow these steps:
+
+To commit your changes locally:
+  * Right click on one of the Eclipse project with a name starting with "sensorhub"
+  * Select "Team -> Commit" from the popup menu
+  * Enter a commit message and select files you want to commit
+  * Click "Commit" (or "Commit and Push" if you want to commit locally and push to your remote repository in a single step)
+  * If you have just pressed "Commit" you will see a arrow with a number on the right of the project names in the package explorer. This indicates that you have N local changes that need to be pushed to the remote repository (i.e. in git terms, your local repository is N commits ahead of your remote).
+
+If you only want to push your last committed changes to your remote repository:
+  * Right click on one of the Eclipse project with a name starting with "sensorhub"
+  * Select "Team -> Push to Upstream" from the popup menu
+  * Click OK
+
+Please see [Egit online documentation](http://wiki.eclipse.org/EGit/User_Guide) for more advanced functionality)
 
 #### Contribute your code
 
-So that we can incorporate your changes to the main branch, please send us a *Pull Request* via GitHub describing your improvements in as much detailed as you can. We'll do our best to process *Pull Request* as fast as possible.
-Thanks in advance for your contribution!
+When you feel you're ready to contribute all or some of your changes to the community, please send us a [Pull Request](http://help.github.com/articles/using-pull-requests/) via GitHub.
+
+So that we can better evaluate your contribution, please describe your improvements in as much details as you can. We'll do our best to process *Pull Request* as fast as possible.
+
+**Thanks in advance for your contribution!**
