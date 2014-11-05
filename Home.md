@@ -1,4 +1,4 @@
-![Logo](./images/sensorhub_logo_128.png)
+![Logo](wiki/images/sensorhub_logo_128.png)
 SensorHub
 ===========================================================
 
