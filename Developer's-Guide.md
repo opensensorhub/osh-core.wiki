@@ -81,19 +81,20 @@ While you're working on your stuff, don't forget to pull changes from the main r
 
 ##### Using the `git` command
 
-First add a new remote pointing to the *sensiasoft* master branch:
+First add a new remote pointing to the *sensiasoft* master branch (you only have to do that the first time):
 
      git remote add upstream http://github.com/sensiasoft/sensorhub
 
-Then pull changes from this remote
+Then pull changes from the "upstream" remote:
 
      git pull upstream
+     git submodule update
 
 *Note that you may have to manually merge things with your working copy if you have made conflicting changes.*
 
 ##### Using Eclipse
 
-First add a new remote pointing to the *sensiasoft* master branch:
+First add a new remote pointing to the *sensiasoft* master branch (you only have to do that the first time):
 
   * Open the "Git Repositories" view (Window -> Show view -> Other -> Git)
   * Open the "sensorhub" repository, right click on "Remotes" and select "Create Remote"
@@ -101,6 +102,15 @@ First add a new remote pointing to the *sensiasoft* master branch:
   * Click the "Change" button next to the URI text box
   * Enter http://github.com/sensiasoft/sensorhub as the URI and click "Finish"
   * Click "Save"
+
+Then pull changes from the "upstream" remote:
+
+  * Open the "Git Repositories" view (Window -> Show view -> Other -> Git)
+  * Right click on the "sensorhub" repository and select "Remote -> Fetch" in the popup menu
+  * Select the "sensiasoft" remote in the "Configured remote repository" item and click "Finish"
+  * Right click on the "Submodules" folder and select "Update submodule" from the popup menu
+  
+You'll then eventually have to merge our changes with yours using the Egit merge command.
    
 
 #### Push your changes to your own repo
