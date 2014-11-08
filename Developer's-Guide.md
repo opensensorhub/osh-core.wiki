@@ -22,7 +22,7 @@ Below are the steps to download and build the code using either command line too
 If you want to build the code and run it on your computer, you'll need the `git` and `maven` programs.
 To clone the code repository locally, first `cd` in the directory where you want the code to be downloaded and use the following command:
 
-    git clone http://github.com/sensiasoft/sensorhub
+    git clone https://github.com/sensiasoft/sensorhub
 
 This will create a folder called "sensorhub" containing the code of the different Maven modules in your current directory. You can then build the project by launching the following commands:
 
@@ -83,7 +83,7 @@ While you're working on your stuff, don't forget to pull changes from the main r
 
 First add a new remote pointing to the *sensiasoft* master branch (you only have to do that the first time):
 
-     git remote add upstream http://github.com/sensiasoft/sensorhub
+     git remote add upstream https://github.com/sensiasoft/sensorhub
 
 Then pull changes from the "upstream" remote:
 
@@ -100,7 +100,7 @@ First add a new remote pointing to the *sensiasoft* master branch (you only have
   * Open the "sensorhub" repository, right click on "Remotes" and select "Create Remote"
   * Enter "upstream" as the remote name, select "Configure fetch" and click "OK"
   * Click the "Change" button next to the URI text box
-  * Enter http://github.com/sensiasoft/sensorhub as the URI and click "Finish"
+  * Enter https://github.com/sensiasoft/sensorhub as the URI and click "Finish"
   * Click "Save"
 
 Then pull changes from the "upstream" remote:
