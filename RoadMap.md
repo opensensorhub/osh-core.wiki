@@ -44,8 +44,8 @@ The following steps are planned for the next releases of !SensorHub :
 
 ## Release 1.1, 02/2015
 
-| *Activity* | *Status* |
-| :--------- | -------- |
+| **Activity** | **Status** |
+| :----------- | ---------- |
 | Web editor for SensorML process chains | - |
 | Monitoring charts for web admin | - |
 
