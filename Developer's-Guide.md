@@ -22,7 +22,7 @@ Below are the steps to download and build the code using either command line too
 If you want to build the code and run it on your computer, you'll need the `git` and `maven` programs.
 To clone the code repository locally, first `cd` in the directory where you want the code to be downloaded and use the following command:
 
-    git clone https://github.com/sensiasoft/sensorhub
+    git clone --recursive https://github.com/sensiasoft/sensorhub
 
 This will create a folder called "sensorhub" containing the code of the different Maven modules in your current directory. You can then build the project by launching the following commands:
 
@@ -87,7 +87,7 @@ First add a new remote pointing to the *sensiasoft* master branch (you only have
 
 Then pull changes from the "upstream" remote:
 
-     git pull upstream
+     git pull upstream master
      git submodule update
 
 *Note that you may have to manually merge things with your working copy if you have made conflicting changes.*
