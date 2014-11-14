@@ -67,7 +67,7 @@ Forking the project this way allows us to incorporate your contribution more eas
 
 #### Clone your GitHub repository
 
-Clone your new GitHub repository locally by following the steps in the [Download and Build](#download-and-build) section using your own fork URL (e.g. https://github.com/yourusername/sensorhub) instead of the *sensiasoft* branch URL. Don't forget to also input your *login* and *password* so you can later write to your repository.
+Clone your new GitHub repository locally by following the steps in the [Download and Build](#option-2-download-and-build) section using your own fork URL (e.g. https://github.com/yourusername/sensorhub) instead of the *sensiasoft* branch URL. Don't forget to also input your *login* and *password* so you can later write to your repository.
 
 #### Work on something new!
 
