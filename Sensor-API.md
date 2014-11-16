@@ -1,9 +1,9 @@
 This page presents the API that one needs to implement to add support for new sensors or actuators. Each new driver is composed of at least 4 classes:
-  * An implementation of ISensorModule
-  * Zero or more implementations of ISensorDataInterface (_at least one for a sensor_)
-  * Zero or more implementations of ISensorControlInterface (_at least one for an actuator_)
-  * An extension of SensorConfig
-  * An implementation of IModuleDescriptor
+  * An implementation of _ISensorModule_
+  * Zero or more implementations of _ISensorDataInterface_ (_at least one for a sensor_)
+  * Zero or more implementations of _ISensorControlInterface_ (_at least one for an actuator_)
+  * An extension of _SensorConfig_
+  * An implementation of _IModuleDescriptor_
 
 _Note: Several sensor drivers can be packaged in a single Maven module, although we encourage this only if the drivers are very closely related and/or have tight inter-dependencies._
  
