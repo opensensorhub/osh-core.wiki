@@ -7,7 +7,7 @@ This page presents the API that one needs to implement to add support for new se
 
 _Note: Several sensor drivers can be packaged in a single Maven module, although we encourage this only if the drivers are very closely related and/or have tight inter-dependencies._
  
-## Creating your own Sensor module
+## Creating your own sensor module
 
 So that it can be more easily integrated to SensorHub build process, we advise you to package each driver (or set of similar drivers) as a separate eclipse project and corresponding Maven module (this is the same for any other module that you may develop to extend SensorHub's functionalities). 
 
