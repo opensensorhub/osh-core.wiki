@@ -9,32 +9,12 @@ _Note: Several sensor drivers can be packaged in a single Maven module, although
  
 ## Creating your own sensor module
 
-So that it can be more easily integrated to SensorHub build process, we advise you to package each driver (or set of similar drivers) as a separate eclipse project and corresponding Maven module (this is the same for any other module that you may develop to extend SensorHub's functionalities). 
+#### Create a new Maven module
 
-If you are using Eclipse with the M2E plugin as described in the [Developer's Guide](./Developer%27s-Guide), you can easily create the new project by following the steps below:
+First create a new Maven Project in Eclipse using the instructions on [this page](./Adding-new-modules).
+For the sake of coherency, you should name your driver project _sensorhub-driver-{your_driver_name}_
 
-Create a new Maven Eclipse project:
-  * Right click in package explorer and select _"New > Other"_
-  * Go down to the _"Maven"_ section and select _"Maven Project"_ then click _"Next"_
-  * Check _"Create a simple project"_ and click _"Next"_
-  * Set _GroupId="org.sensorhub"_ and _ArtifactId="sensorhub-driver-{your_driver_name}"_ (for instance _sensorhub-driver-axis_ for an Axis camera driver)
-  * Fill up the name and description fields with meaningful information
-  * Set Parent Project to _GroupId="org.sensorhub"_, _ArtifactId="sensorhub-all"_, _Version=0.5_ and click _"Finish"_
-
-Move the project inside the sensorhub main folder (by default your project should have been created at the root of the workspace):
-  * Right click on the newly created project
-  * Select _"Refactor > Move"_ from the popup menu
-  * In the location field, insert "sensorhub/" before the project name in order to obtain the following path: _"path/to/your/workspace/sensorhub/sensorhub-driver-{your_driver_name}"_ 
-
-Add dependency to SensorHub core software module:
-  * Open the _pom.xml_ that was created at the root of the project (It should open in a special editor if the M2E plugin was properly installed)
-  * Go to the _"Dependencies"_ tab and click the _"Add"_ button
-  * Enter _"sensorhub"_ in the search box (above the Search Results section)
-  * Wait for results to appear, select _"sensorhub-core"_ in the list and click OK
-  * You can also override the organization and developer name that are inherited from the parent project and put your own.
-  * Save the file and close it 
-
-Create the driver classes:
+#### Create the driver classes:
   * Create a class derived from _"org.sensorhub.api.sensor.SensorConfig"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorConfig"_
   * Create a class derived from _"org.sensorhub.api.sensor.AbstractSensorModule<YourSensorConfig>"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorInterface"_
   * Create a class implementing _"org.sensorhub.api.sensor.ISensorDataInterface"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorOutput"_
