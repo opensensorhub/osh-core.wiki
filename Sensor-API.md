@@ -22,6 +22,7 @@ The [_ISensorModule_](https://github.com/sensiasoft/sensorhub/blob/master/sensor
   * Giving access to the sensor measurement outputs and control inputs
 
 The main functions of the sensor module are shown on the figure below:
+
 ![fig1](images/sensor_module.png)
 
 Each data interface is an output that gives access to a stream of sensor measurements and is an implementation of [_ISensorDataInterface_](#isensordatainterface). Data interfaces are asynchornous in the sense that they can produce data at different rates.
