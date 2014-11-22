@@ -1,3 +1,5 @@
+## Introduction
+
 This page presents the API that one needs to implement to add support for new sensors or actuators. Each new driver is composed of at least 4 classes:
   * An implementation of _ISensorModule_
   * Zero or more implementations of _ISensorDataInterface_ (_at least one for a sensor_)
@@ -5,8 +7,16 @@ This page presents the API that one needs to implement to add support for new se
   * An extension of _SensorConfig_
   * An implementation of _IModuleDescriptor_
 
+The main functions of the sensor module are shown on the figure below:
+
+![fig1](images/sensor_module.png)
+
 _Note: Several sensor drivers can be packaged in a single Maven module, although we encourage this only if the drivers are very closely related and/or have tight inter-dependencies._
  
+
+
+Details about the different interfaces are given in the next sections.
+
 ## Creating your own sensor module
 
 #### Create a new Maven module
