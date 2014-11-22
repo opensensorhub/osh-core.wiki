@@ -43,11 +43,15 @@ Data produced by each output must be made available by an implementation of [_IS
   * Subscribing for data produced by a sensor (push mode)
   * Discovery methods allowing to advertise if push and storage are supported
 
-The measurement record description must be provided as a tree of SWE Common data components (DataRecord, DataArray, Quantity, Time, Count, etc.). A recommended encoding must also be defined which is usually text for simple records of measurements and some binary flavor for imagery, video and other multi-dimensionnal datasets. These components and encodings are provided by the _lib-swe-common_ module.
+The measurement record description must be provided as a tree of SWE Common data components (DataRecord, DataArray, Quantity, Time, Count, etc.). This structure will automatically be used to populate the output section of the SensorML description.
+
+A recommended encoding must also be defined which is usually text for simple records of measurements and some binary flavor for imagery, video and other multi-dimensionnal datasets. 
+
+These components and encodings are provided by the _lib-swe-common_ module.
 
 All data streamed through the same data interface must be synchronous and time-tagged together.
 
-Here again, a default implementation is provided to reduce redundant code and help you get started. The [_AbstractSensorOutput_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/impl/sensor/AbstractSensorOutput.java) class is a basic partial implementation of _ISensorDataInterface_ and can be used as the base for most sensor modules.
+The [_AbstractSensorOutput_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/impl/sensor/AbstractSensorOutput.java) class is provided to reduce redundant code and help you get started. It is a basic partial implementation of _ISensorDataInterface_ that can be used as the base for most sensor modules.
 
 
 ## ISensorControlInterface
@@ -57,6 +61,7 @@ Commands can be sent to the sensor via implementations of _ISensorControlInterfa
   * Scheduling commands to be sent asynchronously and/or at specific times
   * Subscribing to events related to a command that is executed asynchronously
 
+The [_AbstractSensorControl_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/impl/sensor/AbstractSensorControl.java) class is provided to reduce redundant code and help you get started. It is a basic partial implementation of _ISensorControlInterface_ that can be used as the base for most sensor modules.
 
 
 ## SensorConfig
