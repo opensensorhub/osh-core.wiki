@@ -24,23 +24,30 @@ The [_ISensorModule_](https://github.com/sensiasoft/sensorhub/blob/master/sensor
 The main functions of the sensor module are shown on the figure below:
 ![fig1](images/sensor_module.png)
 
-Each data interface gives access to a stream of sensor data and is an implementation . All data streamed through the same data interface must be synchronous.
+Each data interface is an output that gives access to a stream of sensor measurements and is an implementation of [_ISensorDataInterface_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorDataInterface.java). Data interfaces are asynchornous in the sense that they can produce data at different rates (it doesn't even have to produce data at regular intervals).
+
+Each control interface is an input that can receive commands and is an implementation of [_ISensorControlInterface_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorControlInterface.java). Each control input can receive different types of command messages.
+
+More details about these two interfaces are given below.
 
 
 ## ISensorDataInterface
 
-Data produced by each output must be made available by an implementation of _ISensorDataInterface_ that provides methods for:
+Data produced by each output must be made available by an implementation of [_ISensorDataInterface_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorDataInterface.java) that provides methods for:
   * Reading data produced by a sensor (poll mode)
   * Subscribing for data produced by a sensor (push mode)
 
+In addition there are discovery method allowing the implementation to 
 
-## ISensorDataInterface
+All data streamed through the same data interface must be synchronous and time tagged together.
+
+
+## ISensorControlInterface
 
 Commands can be sent to the sensor via implementations of _ISensorControlInterface_ that provides methods for:
   * Sending commands to the sensor/actuator (synchronous or asynchronous)
   * Scheduling commands to be sent asynchronously and/or at specific times
   * Subscribing to events related to a command that is executed asynchronously
-
 
 
 
