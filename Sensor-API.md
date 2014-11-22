@@ -55,7 +55,7 @@ The [_AbstractSensorOutput_](https://github.com/sensiasoft/sensorhub/blob/master
 
 ## ISensorControlInterface
 
-Commands can be sent to the sensor via implementations of _ISensorControlInterface_ that provides methods for:
+Commands can be sent to the sensor via implementations of [_ISensorControlInterface_](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorControlInterface.java) that provides methods for:
   * Sending commands to the sensor/actuator (synchronous or asynchronous)
   * Scheduling commands to be sent asynchronously and/or at specific times
   * Subscribing to events related to a command that is executed asynchronously
