@@ -85,6 +85,6 @@ For the sake of coherency, you should name your driver project _sensorhub-driver
 
 #### Create the driver classes:
   * Create a class derived from _"org.sensorhub.api.sensor.SensorConfig"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorConfig"_
-  * Create a class derived from _"org.sensorhub.api.sensor.AbstractSensorModule<YourSensorConfig>"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorInterface"_
-  * Create a class implementing _"org.sensorhub.api.sensor.ISensorDataInterface"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorOutput"_
-  * If you want to be able to send commands to your sensor, also create a class implementing the _"org.sensorhub.api.sensor.ISensorControlInterface"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorControl"_
+  * Create a class derived from _"org.sensorhub.impl.sensor.AbstractSensorModule<YourSensorConfig>"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorInterface"_
+  * Create a class derived from _"org.sensorhub.impl.sensor.AbstractSensorOutput"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorOutput"_
+  * If you want to be able to send commands to your sensor, also create a class derived from _"org.sensorhub.impl.sensor.AbstractSensorControl"_ called _"org.sensorhub.impl.sensor.yourpackage.YourSensorControl"_
