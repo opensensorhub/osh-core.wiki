@@ -44,7 +44,7 @@ Data produced by each output must be made available by an implementation of [_IS
 
 The measurement record description must be provided as a tree of SWE Common data components (DataRecord, DataArray, Quantity, Time, Count, etc.). This structure will automatically be used to populate the output section of the SensorML description.
 
-A recommended encoding must also be defined which is usually text for simple records of measurements and some binary flavor for imagery, video and other multi-dimensionnal datasets. 
+A recommended encoding must also be defined which is usually text for simple measurements and some binary flavor for imagery, video and other multi-dimensionnal datasets. 
 
 These components and encodings are provided by the _lib-swe-common_ module.
 
