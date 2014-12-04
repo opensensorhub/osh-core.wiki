@@ -88,7 +88,7 @@ Consequently, the `AbstractSensorModule` class returns _false_ in the two method
 
 The default workflow shown on the figure below illustrates the way the current sensor decription is generated when you derive a concrete driver implementation from `AbstractSensorModule`:
 
-![fig1](images/sensorml_gen.png)
+![fig1](images/sensorml_gen.svg)
 
 
 
