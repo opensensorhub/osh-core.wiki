@@ -31,7 +31,7 @@ The following steps are planned for the next releases of !SensorHub :
 | Code based tutorial(s)| - |
 
 
-## Release 1.0, 01/2014
+## Release 1.0, 01/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
