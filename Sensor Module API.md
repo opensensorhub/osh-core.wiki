@@ -82,9 +82,13 @@ However, there is no default support for:
   * Updating the sensor description from outside the driver(except by changing the base SensorML file)
   * Maintaining a history of sensor descriptions (this is because, by default, this feature is better handled by the persistence layer in SensorHub).
 
-So the _AbstractSensorModule_ class returns _false_ several methods to advertise that there is 
+Consequently, the `AbstractSensorModule` class returns _false_ in the two methods reporting support of these functionalities.
 
-#### Generation of the sensor description in SensorML
+#### Default workflow for generating the SensorML description
+
+The default workflow shown on the figure below illustrates the way the current sensor decription is generated when you derive a concrete driver implementation from `AbstractSensorModule`:
+
+![fig1](images/sensorml_gen.png)
 
 
 
