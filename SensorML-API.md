@@ -93,6 +93,7 @@ Add output record (in this case we first create the record object and then add s
     Quantity acc = new QuantityImpl();
     acc.setDefinition("http://mmisw.org/ont/cf/parameter/accuracy");
     acc.getUom().setCode("%");
+    acc.setValue(0.9);
     q1.addQuality(acc);
     rec.addField("temp", q1);
         
