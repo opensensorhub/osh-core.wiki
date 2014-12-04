@@ -54,8 +54,8 @@ Add location as GML point:
 
     Point pos = new PointImpl();
     pos.setId("P01");
-    pos.setSrsName("http://www.opengis.net/def/crs/EPSG/0/4326");
-    pos.setPos(new double[] {45.6, 2.3});
+    pos.setSrsName("http://www.opengis.net/def/crs/EPSG/0/4979");
+    pos.setPos(new double[] {45.6, 2.3, 193.2});
     system.addPositionAsPoint(pos);
 
 
@@ -67,11 +67,11 @@ Add observable property as input:
     obs.setDefinition("http://mmisw.org/ont/cf/parameter/weather");
     system.addInput("weather_phenomena", obs);
 
-Add another input as xlink:
+Add another input as xlink reference:
 
     system.getInputList().add("rain", "http://remotedef.xml", null);
 
-Add output record (in this case we first create the record object and then add sub-components to it):
+Add output record (in this case we first create the record object and then add sub-components to it, before we add it as output):
 
     DataRecord rec = new DataRecordImpl();
     rec.setLabel("Weather Data Record");
