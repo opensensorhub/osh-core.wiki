@@ -79,7 +79,7 @@ The [`AbstractSensorModule`](https://github.com/sensiasoft/sensorhub/blob/master
 
 However, there is no default support for:
 
-  * Updating the sensor description from outside the driver(except by changing the base SensorML file)
+  * Updating the sensor description from outside the driver (except by changing the base SensorML file)
   * Maintaining a history of sensor descriptions (this is because, by default, this feature is better handled by the persistence layer in SensorHub).
 
 Consequently, the `AbstractSensorModule` class returns _false_ in the two methods reporting support of these functionalities.
