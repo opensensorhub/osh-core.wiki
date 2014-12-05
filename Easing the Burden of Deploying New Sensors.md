@@ -2,7 +2,7 @@ A major area where SensorHub users and contributors will focus is in the develop
 
 
 ### Option 1: Creating sensor/actuator modules from scratch using Sensor API
-This is the most general method and perhaps the one favored by some hardcore developers. It involves developing classes that implement the interfaces ISensorModule, ISensorDataInterface, and ISensorControlInterface and extend the class SensorConfig.
+This is the most general method and perhaps the one favored by some hardcore developers. It involves developing classes that implement the interfaces [ISensorModule](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorModule.java), [ISensorDataInterface](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorDataInterface.java), and [ISensorControlInterface](https://github.com/sensiasoft/sensorhub/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/sensor/ISensorControlInterface.java) and extend the class SensorConfig.
 
 **Availability:** This option is currently available.
 
