@@ -6,28 +6,28 @@ The following steps are planned for the next releases of !SensorHub :
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| Finish SWE Common 2.0 implementation (optional + nil values) | Started |
-| SensorML 2.0 implementation (core) | Started |
-| Sensor driver API | Started |
-| Persistence API | Started |
-| Processing API | Started |
-| Service API | Started |
-| Core engine, event framework and module managers | Started | 
-| Initial persistence engine based on PERST | Started |
+| Finish SWE Common 2.0 implementation (optional + nil values) | -> release 0.6 |
+| SensorML 2.0 implementation (core) | Done |
+| Sensor driver API | Done |
+| Persistence API | Done |
+| Processing API | -> release 0.6 |
+| Service API | Done |
+| Core engine, event framework and module managers | Done | 
+| Initial persistence engine based on PERST | Done |
 | OSGI bundle management | Started |
 | Basic admin web-client (based on Vaadin) | Started |
-| Initial design documentation | Started |
+| Initial design documentation | Done |
 
 
 ## Release 0.6, 12/2014
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| SOS 2.0 web service | Started |
+| SOS 2.0 web service | Done |
 | SPS 2.0 web service | Started |
-| SensorML 2.0 implementation (configuration & inheritance) | Started |
+| SensorML 2.0 implementation (configuration & inheritance) | Done |
 | Example Video4Linux camera driver | Started |
-| Generic USB camera (UVC) sensor driver | - |
+| Generic USB camera (UVC) sensor driver | -> release 1.1 |
 | Code based tutorial(s)| - |
 
 
