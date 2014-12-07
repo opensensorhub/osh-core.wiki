@@ -13,7 +13,7 @@ Low level functions of SensorHub (send commands and read data from sensor) are c
 
 ## License
 
-SensorHub is licensed under the [Mozilla Public License version 2.1](http://www.mozilla.org/MPL/2.1/).
+SensorHub is licensed under the [Mozilla Public License version 2.0](http://www.mozilla.org/MPL/2.0/).
 
 
 ## Using
