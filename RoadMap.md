@@ -6,16 +6,14 @@ The following steps are planned for the next releases of !SensorHub :
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| Finish SWE Common 2.0 implementation (optional + nil values) | -> release 0.6 |
-| SensorML 2.0 implementation (core) | Done |
+| New SWE Common 2.0 bindings and implementation | Done |
+| SensorML 2.0 bindings | Done |
 | Sensor driver API | Done |
 | Persistence API | Done |
-| Processing API | -> release 0.6 |
 | Service API | Done |
 | Core engine, event framework and module managers | Done | 
 | Initial persistence engine based on PERST | Done |
 | OSGI bundle management | Started |
-| Basic admin web-client (based on Vaadin) | Started |
 | Initial design documentation | Done |
 
 
@@ -25,10 +23,11 @@ The following steps are planned for the next releases of !SensorHub :
 | :----------- | ---------- |
 | SOS 2.0 web service | Done |
 | SPS 2.0 web service | Started |
-| SensorML 2.0 implementation (configuration & inheritance) | Done |
+| Full support for xlink lazy loading in SWE bindings | Started |
+| Processing API | Started |
 | Example Video4Linux camera driver | Started |
 | Generic USB camera (UVC) sensor driver | -> release 1.1 |
-| Code based tutorial(s)| - |
+| Basic admin web-client (based on Vaadin) | Started |
 
 
 ## Release 1.0, 01/2015
@@ -36,13 +35,15 @@ The following steps are planned for the next releases of !SensorHub :
 | **Activity** | **Status** |
 | :----------- | ---------- |
 | Integration of SensorML processing engine | Started |
+| Advanced SensorML 2.0 implementation (configuration & inheritance) | Started |
 | Web-client for viewing SOS data | - |
 | Web-client for sending commands | - |
 | Example Android sensor driver | Started |
 | Android APK release | - |
+| Code based tutorial(s)| - |
 
 
-## Release 1.1, 02/2015
+## Release 1.1, 04/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
