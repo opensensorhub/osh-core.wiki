@@ -29,6 +29,6 @@ The following tables explains how the server responds to different temporal filt
 
 (2) The stream will be closed as soon as an observation more recent than the end date is produced
 
-(3) If real-time streaming is available, the stream will be closed as in (2). Otherwise it will be closed right after the latest available observation has been sent, even if it is much earlier than the end date.
+(3) If real-time streaming is available, the stream will be closed as in (2). Otherwise it will be closed right after the latest available observation has been sent, even if it is much earlier than the end date (i.e. the request will be treated as `temporalFilter=time,2014-01-01/now`).
 
 *Note: Dates used are in the ISO8601 format and can include the time part or not (e.g. both 2014-01-01Z and 2013-05-06T12:05:00.111Z are valid). When no time is specified, midnight (00:00:00) is assumed.*
