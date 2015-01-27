@@ -22,7 +22,7 @@ Regarding temporal filtering, SensorHub's implementation only supports the TEqua
 | Get never ending real-time stream **             | `temporalFilter=time,now/+Inf`              | |
 | Get observation for a time range overlapping past and future *** | `temporalFilter=time,2014-01-01/2014-03-01` | |
 
-** A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service will have to be used when it's implemented (**TODO**)
+** A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service can be used (**TODO** implement SOS subscription service)
 
 *** In this case the stream will be closed as soon as an observation more recent than the end date is produced
 
