@@ -21,12 +21,12 @@ The following tables explains how the server responds to different temporal filt
 |:-------------|:--------|:--------|
 | Get observation for a historical time range       | `temporalFilter=time,2014-01-01/2014-02-01` | |
 | Get historical data up to the latest observation  | `temporalFilter=time,2014-01-01/now`        | |
-| Get never ending real-time stream **              | `temporalFilter=time,now/+Inf`              | |
-| Get real-time stream ending at specific time **   | `temporalFilter=time,now/2014-03-01`        | |
-| Get observation for a time range overlapping past and future *** | `temporalFilter=time,2014-01-01/2014-03-01` | |
+| Get never ending real-time stream (1)              | `temporalFilter=time,now/+Inf`              | |
+| Get real-time stream ending at specific time (1,2)   | `temporalFilter=time,now/2014-03-01`        | |
+| Get observation for a time range overlapping past and future (1,2) | `temporalFilter=time,2014-01-01/2014-03-01` | |
 
-** A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service can be used (**TODO** implement SOS subscription service)
+(1) A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service can be used (**TODO** implement SOS subscription service)
 
-*** In this case the stream will be closed as soon as an observation more recent than the end date is produced
+(2) In this case the stream will be closed as soon as an observation more recent than the end date is produced
 
 *Note: Dates used are in the ISO8601 format and can include the time part or not (e.g. both 2014-01-01Z and 2013-05-06T12:05:00.111Z are valid). When no time is specified, midnight (00:00:00) is assumed.*
