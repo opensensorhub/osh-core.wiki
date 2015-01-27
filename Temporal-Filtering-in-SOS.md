@@ -6,7 +6,7 @@ Likewise, real-time requests are automatically enabled when a sensor is directly
 
 Regarding temporal filtering, SensorHub's implementation only supports the **TEquals** operator for time instants and **During** operator for time periods and, currently, filtering can only be done on the 'phenomenonTime' property. The special value 'now' represents the limit between historical and real-time data.
 
-The following tables explains how the server responds to different temporal filter settings :
+The following tables explain how the server responds to different temporal filter settings :
 
 ### Time Instants
 | **Behavior** | **KVP** | **XML** |
