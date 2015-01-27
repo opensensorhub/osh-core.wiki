@@ -9,20 +9,20 @@ Regarding temporal filtering, SensorHub's implementation only supports the **TEq
 The following tables explain how the server responds to different temporal filter settings :
 
 ### Time Instants
-| **Behavior** | **KVP** | **XML** |
-|:-------------|:--------|:--------|
-| Get observation at exact time | `temporalFilter=phenomenonTime,2014-04-01T00:00:00Z` |  |
-| Get latest observation        | `temporalFilter=phenomenonTime,now`                  |  |
+| **Behavior** | **Request** |
+|:-------------|:------------|
+| Get observation at exact time | `temporalFilter=phenomenonTime,2014-04-01T00:00:00Z` |
+| Get latest observation        | `temporalFilter=phenomenonTime,now`                  |
 
 ### Time Periods
 *In all the examples below, 'now' is considered to be at 2014-02-20 and we assume storage contains data until this date.*
 
-| **Behavior** | **KVP** | **XML** |
-|:-------------|:--------|:--------|
-| Get observations for a historical time range       | `temporalFilter=phenomenonTime,2014-01-01/2014-02-01` | |
-| Get historical data up to the latest observation  | `temporalFilter=phenomenonTime,2014-01-01/now`        | |
-| Get real-time stream ending at specific time (1,2)   | `temporalFilter=phenomenonTime,now/2014-03-01`        | |
-| Get observations for a time range overlapping past and future (1,3) <br/>(*not supported for now*) | `temporalFilter=time,2014-01-01/2014-03-01` | |
+| **Behavior** | **Request** |
+|:-------------|:------------|
+| Get observations for a historical time range      | `temporalFilter=phenomenonTime,2014-01-01/2014-02-01` |
+| Get historical data up to the latest observation  | `temporalFilter=phenomenonTime,2014-01-01/now`        |
+| Get real-time stream ending at specific time (1,2)  | `temporalFilter=phenomenonTime,now/2014-03-01`      |
+| Get observations for a time range overlapping past and future (1,3) (*not supported for now*) | `temporalFilter=time,2014-01-01/2014-03-01` |
 
 (1) A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service can be used (**TODO** implement SOS subscription service)
 
