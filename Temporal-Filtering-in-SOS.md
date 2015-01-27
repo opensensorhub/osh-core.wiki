@@ -15,13 +15,14 @@ The following tables explains how the server responds to different temporal filt
 | Get latest observation        | `temporalFilter=time,now`                  |  |
 
 ### Time Periods
-*In all the examples below, we assume storage contains data until 2014-02-20.*
+*In all the examples below, 'now' is considered to be at 2014-02-20 and we assume storage contains data until this date.*
 
 | **Behavior** | **KVP** | **XML** |
 |:-------------|:--------|:--------|
 | Get observation for a historical time range       | `temporalFilter=time,2014-01-01/2014-02-01` | |
 | Get historical data up to the latest observation  | `temporalFilter=time,2014-01-01/now`        | |
-| Get never ending real-time stream **             | `temporalFilter=time,now/+Inf`              | |
+| Get never ending real-time stream **              | `temporalFilter=time,now/+Inf`              | |
+| Get real-time stream ending at specific time **   | `temporalFilter=time,now/2014-03-01`        | |
 | Get observation for a time range overlapping past and future *** | `temporalFilter=time,2014-01-01/2014-03-01` | |
 
 ** A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service can be used (**TODO** implement SOS subscription service)
