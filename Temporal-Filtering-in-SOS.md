@@ -13,13 +13,17 @@ Regarding temporal filtering, SensorHub's implementation only supports the TEqua
 | Get latest observation        | `temporalFilter=time,now`                  |  |
 
 ### Time Periods
+*In all the examples below, we assume storage contains data until 2014-02-20.*
+
 | **Behavior** | **KVP** | **XML** |
 |:-------------|:--------|:--------|
-| Get observation for a historical time range <br/>(assuming storage contains data until 2014-02-20) | `temporalFilter=time,2014-01-01/2014-02-01` | |
-| Get historical data up to the latest observation | `temporalFilter=time,2014-01-01/now` | |
-| Get never ending real-time stream<br/>(only available if sampling period is lower than threshold)           | `temporalFilter=time,now/+Inf` | |
-| Get observation for a time range containing historical data + future data<br/>(assuming storage contains data until 2014-02-20, in this case the stream will be closed as soon as an observation more recent than the end date is produced) | `temporalFilter=time,2014-01-01/2014-03-01` | |
+| Get observation for a historical time range       | `temporalFilter=time,2014-01-01/2014-02-01` | |
+| Get historical data up to the latest observation  | `temporalFilter=time,2014-01-01/now`        | |
+| Get never ending real-time stream **             | `temporalFilter=time,now/+Inf`              | |
+| Get observation for a time range overlapping past and future *** | `temporalFilter=time,2014-01-01/2014-03-01` | |
 
-*Note: Dates used can include the time part or not (e.g. both 2014-01-01Z and 2013-05-06T12:05:00.111Z are valid). When no time is specified, midnight (00:00:00) is assumed.*
+** A real-time stream is only available through a persistent connection if sampling period is lower than a certain threshold (usually a few seconds). For lower rate data producers, the subscription service will have to be used when it's implemented (**TODO**)
 
-**TODO:** implement subscriptions to receive future data
+*** In this case the stream will be closed as soon as an observation more recent than the end date is produced
+
+*Note: Dates used are in the ISO8601 format and can include the time part or not (e.g. both 2014-01-01Z and 2013-05-06T12:05:00.111Z are valid). When no time is specified, midnight (00:00:00) is assumed.*
