@@ -8,7 +8,7 @@ The framework allows one to connect any kinds of sensors and actuators to a comm
 
 SensorHub embeds the full power of OGC web services ([Sensor Observation Service](http://www.opengeospatial.org/standards/sos) or SOS, [Sensor Planning Service](http://www.opengeospatial.org/standards/sps) or SPS) to communicate with all connected sensors in the network as well as to provide robust metadata (owner, location and orientation, calibration, etc.) about them using the [SensorML 2.0](http://www.opengeospatial.org/standards/sensorml) standard. Through these standards, several SensorHub instances can also communicate with each other to form larger networks.
 
-In addition, SensorHub will enable on-board processing using uploaded aggregate processes inscribed in SensorML. Such processes might include creating of higher-level outputs, determination of alert status, or geolocation of observations as well as applying processing to incoming task commands.
+In addition, SensorHub will enable on-board processing using uploaded aggregate processes inscribed in SensorML. Such processes might enable, for example, the creation of higher-level outputs, determination of alert status, or geolocation of observations as well as apply processing to incoming task commands.
 
 Low level functions of SensorHub (send commands and read data from sensor) are coded efficiently and can be used on embedded hardware running [Java SE®](http://www.oracle.com/technetwork/java/javase), [Java ME®](http://www.oracle.com/technetwork/java/embedded/javame) or [Android®](http://www.android.com) while more advanced data processing capabilities are fully multi-threaded and can thus benefit from a more powerful hardware platform (e.g. multi-processor servers or even clusters).
 
