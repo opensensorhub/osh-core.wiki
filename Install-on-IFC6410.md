@@ -2,6 +2,9 @@ The IFC6410 is a powerful development board carrying a Qualcomm Snapdragon chips
 
 We have successfully run SensorHub on it to stream video feed from Axis camera. This page describes the procedure to get the board up and running with Linaro Ubuntu Linux and then install SensorHub on it.
 
+
+## Install the latest Ubuntu OS on the IFC6410
+
 You'll first have to flash your board with the latest Ubuntu Linux version for Snapdragon provided by Linaro. For this, go to: http://releases.linaro.org/latest/ubuntu/snapdragon
 
 ```
