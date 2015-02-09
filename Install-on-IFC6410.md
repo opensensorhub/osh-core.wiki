@@ -1,6 +1,6 @@
-The IFC6410 is a powerful development board carrying a Qualcomm Snapdragon chipset (600) and that can run Linux.
+The IFC6410 is a powerful development board carrying a Qualcomm Snapdragon chipset (600) that can run Linux.
 
-We have successfully run SensorHub on it to stream video feed from Axis camera. This page describes the procedure to get the board up and running with Linaro Ubuntu Linux and then install SensorHub on it.
+Although we had (and still have) some issues with wifi stability on this board, we have successfully run SensorHub on it to stream a video feed from an Axis camera. This page describes the procedure to get the board up and running with Linaro Ubuntu Linux and then install SensorHub on it.
 
 
 ## Install the latest Ubuntu OS on the IFC6410
@@ -27,9 +27,23 @@ depmod
 modprobe ath6kl_sdio
 ```
 
-To get it to load automatically on startup, you may want to add `ath6kl_sdio` to your `/etc/modules` config file as well.
+To get the module to load automatically on startup, you may also have to add `ath6kl_sdio` to your `/etc/modules` config file as well.
 
+Another issue with the out-of-the-box networking setup provided by Linaro is that the board will take a long time to boot when the ethernet port is disconnected. This is because eth0 DHCP is configured in `/etc/network/interfaces` instead of being managed by NetworkManager. To prevent this issue, you just have to comment these two lines in `/etc/network/interfaces`:
 
+```
+#auto eth0
+#iface eth0 inet dhcp
+```
+
+Aletnatively, you can setup a fixed ip address this way:
+
+```
+iface eth0 inet static
+address 192.168.1.5
+netmask 255.255.255.0
+gateway 192.168.1.254
+```
 
 
 
