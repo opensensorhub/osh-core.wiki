@@ -36,7 +36,7 @@ Another issue with the out-of-the-box networking setup provided by Linaro is tha
 #iface eth0 inet dhcp
 ```
 
-Aletnatively, you can setup a fixed ip address this way:
+If you want DHCP, you can just leave the file as-is (with the two lines commented) and `NetworkManager` will properly handle DHCP for you. If you want a static IP address, you can set it up by adding this to the file:
 
 ```
 iface eth0 inet static
