@@ -3,7 +3,7 @@ The IFC6410 is a powerful development board carrying a Qualcomm Snapdragon chips
 Although we had (and still have) some issues with wifi stability on this board, we have successfully run SensorHub on it to stream a video feed from an Axis camera. This page describes the procedure to get the board up and running with Linaro Ubuntu Linux and then install SensorHub on it.
 
 
-## Install the latest Ubuntu OS on the IFC6410
+### Install the latest Ubuntu OS on the IFC6410
 
 You'll first have to flash your board with the latest Ubuntu Linux version for Snapdragon provided by Linaro. For this, go to: http://releases.linaro.org/latest/ubuntu/snapdragon
 
@@ -45,5 +45,14 @@ netmask 255.255.255.0
 gateway 192.168.1.254
 ```
 
+### Install SensorHub on the board
 
+The only additional thing you need before you can install and run sensorhub on the board is a version of java 7. This can be either openjdk or Oracle JVM. You can install the former by doing:
+
+```
+apt-get update
+apt-get install openjdk-7-jdk
+```
+
+If you download Java from Oracle, remember you need the ARM version. You can download it from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-arm-downloads-2187468.html) at the time of writing.
 
