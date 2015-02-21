@@ -10,7 +10,6 @@ The following steps are planned for the next releases of !SensorHub :
 | SensorML 2.0 bindings | Done |
 | Sensor driver API | Done |
 | Persistence API | Done |
-| Service API | Done |
 | Core engine, event framework and module managers | Done | 
 | Initial persistence engine based on PERST | Done |
 | Initial design documentation | Done |
