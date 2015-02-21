@@ -37,7 +37,7 @@ The following steps are planned for the next releases of SensorHub :
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| Optimization for video | Started |
+| Optimizations for video | Started |
 | Web editor for SensorML process chains | - |
 | Monitoring charts for web admin | - |
 | Generic USB camera (UVC) sensor driver | - |
