@@ -17,27 +17,22 @@ The following steps are planned for the next releases of !SensorHub :
 | Initial design documentation | Done |
 
 
-## Release 0.6, 12/2014
-
-| **Activity** | **Status** |
-| :----------- | ---------- |
-| SOS 2.0 web service | Done |
-| SPS 2.0 web service | Done (sync commands only) |
-| Full support for xlink lazy loading in SWE bindings | Started |
-| Processing API | Started |
-| Basic admin web-client (based on Vaadin) | Started |
-
-
 ## Release 1.0, 02/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
+| Processing API | Started |
 | Integration of SensorML processing engine | Started |
 | Advanced SensorML 2.0 implementation (configuration & inheritance) | Started |
+| SOS 2.0 web service | Done |
+| SPS 2.0 web service | Done (sync commands only) |
+| Full support for xlink lazy loading in SWE bindings | Started |
+| Admin web-client (based on Vaadin) | Started |
 | Web-client for viewing SOS data | - |
 | Web-client for sending commands | - |
-| Example Android sensor driver | Done |
 | Android APK release | Done |
+| Example Android sensor driver | Done |
+| Example Video4Linux camera driver | Done |
 
 
 ## Release 1.1, 04/2015
@@ -46,7 +41,6 @@ The following steps are planned for the next releases of !SensorHub :
 | :----------- | ---------- |
 | Web editor for SensorML process chains | - |
 | Monitoring charts for web admin | - |
-| Example Video4Linux camera driver | Started |
 | Generic USB camera (UVC) sensor driver | - |
 
 
