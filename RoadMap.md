@@ -1,6 +1,6 @@
 # Roadmap
 
-The following steps are planned for the next releases of !SensorHub :
+The following steps are planned for the next releases of SensorHub :
 
 ## Release 0.5, 11/2014
 
