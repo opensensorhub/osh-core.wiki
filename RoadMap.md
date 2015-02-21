@@ -29,17 +29,18 @@ The following steps are planned for the next releases of SensorHub :
 | Android APK release | Done |
 | Example Android sensor driver | Done |
 | Example Video4Linux camera driver | Done |
+| Web-client for viewing SOS data | see [swe-client](https://github.com/mikebotts/swe-client) |
+| Web-client for sending commands | see [swe-client](https://github.com/mikebotts/swe-client) |
 
 
 ## Release 1.1, 04/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
+| Optimization for video | Started |
 | Web editor for SensorML process chains | - |
 | Monitoring charts for web admin | - |
 | Generic USB camera (UVC) sensor driver | - |
-| Web-client for viewing SOS data | see [swe-client](https://github.com/mikebotts/swe-client) |
-| Web-client for sending commands | see [swe-client](https://github.com/mikebotts/swe-client) |
 
 
 ## Release 2.X, ???
