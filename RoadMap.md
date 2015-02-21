@@ -15,7 +15,7 @@ The following steps are planned for the next releases of SensorHub :
 | Initial design documentation | Done |
 
 
-## Release 1.0, 02/2015
+## Release 1.0, 03/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
