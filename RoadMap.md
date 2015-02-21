@@ -13,7 +13,6 @@ The following steps are planned for the next releases of !SensorHub :
 | Service API | Done |
 | Core engine, event framework and module managers | Done | 
 | Initial persistence engine based on PERST | Done |
-| OSGI bundle management | Started |
 | Initial design documentation | Done |
 
 
@@ -53,3 +52,4 @@ The following steps are planned for the next releases of !SensorHub :
 | Remote code upload for plugins | - |
 | Local ontology service | - |
 | P2P discovery & notification services | - |
+| OSGI bundle management | Started |
