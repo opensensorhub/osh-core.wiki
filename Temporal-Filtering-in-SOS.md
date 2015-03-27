@@ -8,11 +8,13 @@ Regarding temporal filtering, SensorHub's implementation only supports the **TEq
 
 The following tables explain how the server responds to different temporal filter settings :
 
+
 ### Time Instants
 | **Behavior** | **Request** |
 |:-------------|:------------|
 | Get observation at exact time | `temporalFilter=phenomenonTime,2014-04-01T00:00:00Z` |
 | Get latest observation        | `temporalFilter=phenomenonTime,now`                  |
+
 
 ### Time Periods
 *In all the examples below, 'now' is considered to be at 2014-02-20 and we assume storage contains data until this date.*
@@ -31,3 +33,10 @@ The following tables explain how the server responds to different temporal filte
 (3) If real-time streaming is available, the stream will be closed as in (2). Otherwise it will be closed right after the latest available observation has been sent, even if it is much earlier than the end date (i.e. the request will be treated as `temporalFilter=time,2014-01-01/now`).
 
 *Note: Dates used are in the ISO8601 format and can include the time part or not (e.g. both 2014-01-01Z and 2013-05-06T12:05:00.111Z are valid). When no time is specified, midnight (00:00:00) is assumed.*
+
+### Replay Extension
+The SOS implementation also supports replaying historical observations at arbitrary speed (i.e. at real-time speed, or slower/faster than real-time). This is supported by adding the `replaySpeed` parameter to a historical GetResult KVP request, such as in `temporalFilter=phenomenonTime,2014-01-01/2014-02-01&replaySpeed=2`. The parameter has no effect for a live stream request (i.e. if the requested period starts at 'now')
+
+Observations are replayed at exactly real-time speed (according to observations time tags) with `replaySpeed=1`. The replay value is in fact a factor relative to real-time so that 10 meansreplaying 10x faster than real-time (if bandwidth permits!) and 0.1 means replaying 10x slower than real-time.
+
+SensorHub implements this functionality by pausing the SOS data provider thread just the right amount of time to match the period infered by two successive measurement record times.
