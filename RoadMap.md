@@ -15,7 +15,7 @@ The following steps are planned for the next releases of SensorHub :
 | Initial design documentation | Done |
 
 
-## Release 1.0, 03/2015
+## [Release 1.0](https://github.com/sensiasoft/sensorhub/releases/tag/v1.0-beta), 03/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
