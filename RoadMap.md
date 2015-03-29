@@ -19,8 +19,8 @@ The following steps are planned for the next releases of SensorHub :
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| Processing API | Started |
-| Integration of SensorML processing engine | Started |
+| Processing API | Done |
+| Integration of SensorML processing engine | Done |
 | SOS 2.0 web service | Done |
 | SPS 2.0 web service | Done (sync commands only) |
 | Android APK release | Done |
