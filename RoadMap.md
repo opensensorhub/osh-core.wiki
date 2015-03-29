@@ -21,11 +21,8 @@ The following steps are planned for the next releases of SensorHub :
 | :----------- | ---------- |
 | Processing API | Started |
 | Integration of SensorML processing engine | Started |
-| Advanced SensorML 2.0 implementation (configuration & inheritance) | Started |
 | SOS 2.0 web service | Done |
 | SPS 2.0 web service | Done (sync commands only) |
-| Full support for xlink lazy loading in SWE bindings | Started |
-| Admin web-client (based on Vaadin) | Started |
 | Android APK release | Done |
 | Example Android sensor driver | Done |
 | Example Video4Linux camera driver | Done |
@@ -33,14 +30,26 @@ The following steps are planned for the next releases of SensorHub :
 | Web-client for sending commands | see [swe-client](https://github.com/mikebotts/swe-client) |
 
 
-## Release 1.1, 04/2015
+## Release 1.1, 05/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| Optimizations for video | Started |
-| Web editor for SensorML process chains | - |
-| Monitoring charts for web admin | - |
+| Full support for xlink lazy loading in SWE bindings | Started |
+| Advanced SensorML 2.0 implementation (configuration & inheritance) | Started |
+| Full Feature of Interest Support | - |
+| Admin web-client (based on Vaadin) | Started |
+| Support for sensor arrays in drivers, SOS and SPS | - |
+
+
+## Release 1.2, 07/2015
+
+| **Activity** | **Status** |
+| :----------- | ---------- |
+| Web editor for SensorML process metadata | - |
 | Generic USB camera (UVC) sensor driver | - |
+| NMEA sensor driver | - |
+| Monitoring charts for web admin | Started |
+| Optimizations for video | Started |
 
 
 ## Release 2.X, ???
@@ -53,3 +62,4 @@ The following steps are planned for the next releases of SensorHub :
 | Local ontology service | - |
 | P2P discovery & notification services | - |
 | OSGI bundle management | Started |
+| Web editor for SensorML process chains | - |
