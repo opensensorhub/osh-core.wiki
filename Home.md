@@ -11,26 +11,3 @@ SensorHub embeds the full power of OGC web services ([Sensor Observation Service
 In addition, SensorHub will enable on-board processing using uploaded aggregate processes inscribed in SensorML. Such processes might enable, for example, the creation of higher-level outputs, determination of alert status, or geolocation of observations as well as apply processing to incoming task commands.
 
 Low level functions of SensorHub (send commands and read data from sensor) are coded efficiently and can be used on embedded hardware running [Java SE®](http://www.oracle.com/technetwork/java/javase), [Java ME®](http://www.oracle.com/technetwork/java/embedded/javame) or [Android®](http://www.android.com) while more advanced data processing capabilities are fully multi-threaded and can thus benefit from a more powerful hardware platform (e.g. multi-processor servers or even clusters).
-
-
-## License
-
-SensorHub is licensed under the [Mozilla Public License version 2.0](http://www.mozilla.org/MPL/2.0/).
-
-
-## Using
-
-Refer to the [User's Guide](wiki/User's-Guide) for instructions on how to install and use SensorHub.
-
-
-## Building
-
-SensorHub can be built using Maven either from the command line or within Eclipse. Please see the [Developer's Guide](wiki/Developer%27s-Guide) for detailed instructions.
-
-
-## Contributing
-
-Refer to the [Developer's Guide](wiki/Developer's-Guide) for instructions on how to setup your development environment in Eclipse.
-
-Several sensor driver examples are available in the source code to help you get started.
-
