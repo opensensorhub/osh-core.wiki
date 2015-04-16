@@ -29,6 +29,10 @@ This will create a folder called "sensorhub" containing the code of the differen
      cd sensorhub
      mvn clean install 
 
+You can then run SensorHub with an example configuration file. The following example launches SensorHub with only the fake sensors provided in the default build:
+
+     mvn -e exec:java -Dexec.includePluginDependencies="true" -Dexec.mainClass="org.sensorhub.impl.SensorHub" -Dexec.args="sensorhub-test/src/test/resources/config_fakesensors_with_storage.json db"
+
 
 #### Using Eclipse
 
