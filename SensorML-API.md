@@ -11,41 +11,60 @@ _Note: Most of the following examples are actually extracted from the 'testGener
 
 ## High-Level Descriptive Info
 
-One can set name and description of a sensor:
+The first thing you need to do to create or add to a SensorML description is to instantiate SML and SWE helperfactories:
 
-    system.setName("Garage Thermometer");
-    system.setDescription("Thermometer located next to the door inside my garage");
+```java
+SMLHelper smlFac = new SMLHelper();
+SWEHelper sweFac = new SWEHelper();
+```
+
+Then, if you don't already have one, create the top level process or system instance. For instance a `PhysicalSystem` entity is created like so:
+
+```java
+PhysicalSystem system = smlFac.newPhysicalSystem();
+```
+
+You can then set name and description of the system:
+
+```java
+system.setName("Garage Thermometer");
+system.setDescription("Thermometer located next to the door inside my garage");
+```
 
 You can also set the parent type of this sensor (this is typically used to reference a SensorML description providing more details about the sensor such as the SensorML document/datasheet provided by the manufacturer):
 
-    system.setTypeOf(new ReferenceImpl("http://manufacturer.org/datasheets/sensor1234.xml"));
+```java
+system.setTypeOf(new ReferenceImpl("http://manufacturer.org/datasheets/sensor1234.xml"));
+```
 
 
 ## Advanced Metadata 
 
 Add contact information:
 
-    ContactList contacts = new ContactListImpl();
-    CIResponsibleParty contact = new CIResponsiblePartyImpl();
-    contact.setIndividualName("Gérard Blanquet");
-    contact.setOrganisationName("Time Soft S.A.");
-    contact.getContactInfo().getAddress().addDeliveryPoint("10 rue du Nord");
-    contact.getContactInfo().getAddress().setPostalCode("75896");
-    contact.getContactInfo().getAddress().setCity("Paris");
-    contact.getContactInfo().getAddress().setCountry("FRANCE");
-    contact.setRole(new CodeListValueImpl("operator"));
-    contacts.addContact(contact);
-    system.addContacts(contacts);
+```java
+ContactList contacts = smlFac.newContactList();
+CIResponsibleParty contact = smlFac.newResponsibleParty();
+contact.setIndividualName("Gérard Blanquet");
+contact.setOrganisationName("Time Soft S.A.");
+contact.getContactInfo().getAddress().addDeliveryPoint("10 rue du Nord");
+contact.getContactInfo().getAddress().setPostalCode("75896");
+contact.getContactInfo().getAddress().setCity("Paris");
+contact.getContactInfo().getAddress().setCountry("FRANCE");
+contact.setRole(new CodeListValueImpl("operator"));
+contacts.addContact(contact);
+system.addContacts(contacts);
+```
 
 Add characteristics:
 
-    CharacteristicList mechSpecs = new CharacteristicListImpl();
-    Quantity weightSpec = new QuantityImpl();
-    weightSpec.setDefinition("http://sweet.jpl.nasa.gov/2.3/propMass.owl#Mass");
-    weightSpec.getUom().setCode("kg");
-    weightSpec.setValue(12.3);
-    mechSpecs.addCharacteristic("weight", weightSpec);
-    system.addCharacteristics("mechanical", mechSpecs);
+```java
+CharacteristicList mechSpecs = smlFac.newCharacteristicList();
+Quantity weightSpec = sweFac.newQuantity("http://sweet.jpl.nasa.gov/2.3/propMass.owl#Mass", "Weight", null, "kg");
+weightSpec.setValue(12.3);
+mechSpecs.addCharacteristic("weight", weightSpec);
+system.addCharacteristics("mechanical", mechSpecs);
+```
 
 
 ## Sensor Location
@@ -61,15 +80,13 @@ Add location as GML point:
 
 ## Sensor Inputs/Outputs/Parameters
 
+All inputs, outputs and parameters in SensorML are described using the SWE Common Language so you can use the `SWEHelper` class to create these structures. 
+
 Add observable property as input:
 
     ObservableProperty obs = new ObservablePropertyImpl();
     obs.setDefinition("http://mmisw.org/ont/cf/parameter/weather");
     system.addInput("weather_phenomena", obs);
-
-Add another input as xlink reference:
-
-    system.getInputList().add("rain", "http://remotedef.xml", null);
 
 Add output record (in this case we first create the record object and then add sub-components to it, before we add it as output):
 
@@ -105,3 +122,7 @@ Add output record (in this case we first create the record object and then add s
     rec.addField("press", q2);
       
     system.addOutput("weather_data", rec);
+
+Inputs and Outputs can also be added as xlink references, for instance:
+
+    system.getInputList().add("rain", "http://remotedef.xml", null);
