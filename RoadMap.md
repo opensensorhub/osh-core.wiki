@@ -36,7 +36,7 @@ The following steps are planned for the next releases of SensorHub :
 | :----------- | ---------- |
 | Full support for xlink lazy loading in SWE bindings | Started |
 | Advanced SensorML 2.0 implementation (configuration & inheritance) | Started |
-| Full Feature of Interest Support | - |
+| Full Feature of Interest Support | Started |
 | Admin web-client (based on Vaadin) | Started |
 | Support for sensor arrays in drivers, SOS and SPS | - |
 
