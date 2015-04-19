@@ -29,6 +29,10 @@ This will create a folder called "sensorhub" containing the code of the differen
      cd sensorhub
      mvn clean install 
 
+_Note 1: The first time you launch Maven, the build process can take a while because Maven goes to fetch its own dependencies (i.e. Maven plugins) as well as SensorHub's dependencies. Later builds will go faster because these dependencies are cached locally in a local Maven repository._
+
+_Note 2: Some of the JUnit tests automatically run during the 'test' phase of the SensorHub build process need to instantiate a server on port 8080. These tests will fail if something else is running on this port when you launch the command above._
+
 You can then run SensorHub with an example configuration file. For instance, the following command launches SensorHub with only the fake sensors provided in the default build:
 
      mvn -N -e exec:java -Dexec.mainClass="org.sensorhub.impl.SensorHub" -Dexec.args="sensorhub-test/src/test/resources/config_fakesensors_with_storage.json db"
