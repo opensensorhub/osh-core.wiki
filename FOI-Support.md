@@ -2,7 +2,13 @@ Some design decisions about FOI support in SensorHub.
 
 ### Sensor/Data Producer API
 
-The FoiEvent allows sensor to notify that a new FOI is being targeted. This typically triggers storage to save the Feature description (only simple feature supported for now).
+The FoiEvent allows sensor to notify that a new FOI is being targeted. This typically triggers storage to 
+save the Feature description (only simple feature supported for now).
+
+The Foi ID is not included in each DataEvent so 
+
+
+### Connection to SensorML
 
 The current SensorML description will include only the last FOI being currently targeted by the sensor.
 
