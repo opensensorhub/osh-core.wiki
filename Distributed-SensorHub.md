@@ -1,4 +1,4 @@
-### General Thoughts
+### In Thoughts
 
 Some ideas about what's needed to make SensorHub fully deployable accross multiple servers
 
@@ -8,7 +8,7 @@ Some ideas about what's needed to make SensorHub fully deployable accross multip
 
 
 
-### Thoughts on KAFKA
+### KAFKA
 
 In order to support high performance computing on cloud infrastructure, we're planning to develop an implementation of IEventDispatcher that connects to a [KAFKA](http://kafka.apache.org/) cluster. This will be encapsulated in a SensorHub module that registers itself with the EventManager singleton.
 
