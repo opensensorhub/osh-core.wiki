@@ -15,6 +15,15 @@ NEW_FOI events typically trigger storage to save the Feature description (only s
 
 The FoI ID is not included in each DataEvent (for efficiency) so the storage also has to prepare doing the necessary indexing on receiving the FoiEvent. All further measurements are to be associated with the latest FOI notified.
 
+In PERST storage implementation, each FoI is associated to a list of time periods during which the FoI was observed.
+
+
+### SOS
+
+FoI are also made available from the SOS service implementation:
+
+A new FoI can be added through InsertSensor, InsertObservation or InsertResultTemplate request. In all 3 cases, the SOS implementation needs to be associated to a feature storage so that the feature description can be persisted.
+
 
 ### Connection to SensorML
 
