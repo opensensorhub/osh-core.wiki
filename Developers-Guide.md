@@ -121,6 +121,13 @@ Then pull changes from the "upstream" remote:
   * Right click on the "Submodules" folder and select "Update submodule" from the popup menu
   
 You'll then eventually have to merge our changes with yours using the Egit merge command.
+
+Also don't forget to import new Eclipse projects that may have been added since your last update. For this, follow these steps:
+
+  * Right click in your workspace and select "Import..." in the context menu
+  * Select "Existing project into workspace" from the "General" section and click "Next"
+  * Browse to the folder where you clones our repo (usually called "sensorhub")
+  * Select the missing projects in the list (all the projects that are not already in your workspace should already be selected) and click "Finish"
    
 
 #### Push your changes to your own repo
