@@ -122,7 +122,7 @@ Then pull changes from the "upstream" remote:
   
 You'll then eventually have to merge our changes with yours using the Egit merge command.
 
-Also don't forget to import new Eclipse projects that may have been added since your last update. For this, follow these steps:
+Note: Also don't forget to import new Eclipse projects that may have been added since your last update. For this, follow these steps:
 
   * Right click in your workspace and select "Import..." in the context menu
   * Select "Existing project into workspace" from the "General" section and click "Next"
