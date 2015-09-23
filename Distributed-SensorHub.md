@@ -1,4 +1,4 @@
-### In Thoughts
+### Thoughts on Distributed Implementation
 
 Some ideas about what's needed to make SensorHub fully deployable accross multiple servers
 
