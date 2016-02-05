@@ -1,4 +1,4 @@
-## Some ideas about where security is needed in OSH
+## Thoughts on where security is needed in OSH
 
 - Secure access to services on a per operation basis (permission based)
 - Secure access to SWE services on a per offering basis (permission based)
