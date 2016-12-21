@@ -17,6 +17,8 @@ The event bus is at the core of sensorhub implementation. It is the main way of 
   @enduml
 )
 
-For efficiency, the implementation creates a dedicated instance of IEventHandler for each different listener/topic combination so we can avoid a map lookup for each message. 
+For efficiency, the implementation creates a dedicated instance of [IEventHandler](https://github.com/opensensorhub/osh-core/blob/master/sensorhub-core/src/main/java/org/sensorhub/api/common/IEventHandler.java) for each different listener/topic combination so we can avoid a map lookup for each message. 
+
+OSH now uses an asynchronous implementation of IEventHandler called [AsyncEventHandler](https://github.com/opensensorhub/osh-core/blob/master/sensorhub-core/src/main/java/org/sensorhub/impl/common/AsyncEventHandler.java) that multi-threads event dispatching while maintaining message order. 
 
  
