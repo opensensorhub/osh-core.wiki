@@ -52,7 +52,7 @@ This extension is to allow a sensor to register itself with an SPS endpoint (we'
 
 4. SPS capabilities are then updated with a new offering and clients can start submitting commands that will be forwarded to the sensor by the SPS server.
 
-The first advantage of these new operations is that the SPS-T server can be completely generic (no need for specific local sensor drivers) since it just forwards SWE common encoded messages to the sensor. The second advantage is that the sensor itself doesn't need to run an HTTP server and can reside behind a firewall or NAT since it initiates the persistent connection (rather than accepting incoming HTTP requests).
+The first advantage of these new operations is that the SPS-T server can be completely generic since it just forwards SWE common encoded messages to the sensor (similarly to SOS-T, it doesn't need specific knowledge about the sensor). The second advantage is that the sensor itself does not need to run an HTTP server and can reside behind a firewall or NAT since it initiates the persistent connection (rather than having to accept incoming HTTP requests).
 
 Below is a UML sequence diagram illustrating these different phases:
 
