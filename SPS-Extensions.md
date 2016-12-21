@@ -21,5 +21,3 @@ Combined with asset locking: Call ReserveAsset request to reserve the asset for 
 2. The sensor then registers supported command streams using the InsertTaskingTemplate operation (consistent with InsertResultTemplate in SOS)
 
 3. The actual command stream is created when the sensors issues a ConnectTaskingStream using Websocket
-
-<iframe frameborder="0" style="width:100%;height:283px" src="https://www.draw.io/?chrome=0&nav=1#G0B3EZQJqOfG9sSFZNUEJDcEZWRWc"></iframe>
