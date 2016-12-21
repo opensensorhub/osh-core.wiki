@@ -35,11 +35,11 @@ The following steps are planned for the next releases of SensorHub :
 | **Activity** | **Status** |
 | :----------- | ---------- |
 | Full Feature of Interest Support | Done |
-| Admin web-client (Vaadin) | Done |
+| Real-time admin web-client (Vaadin) | Done |
 | Support for sensor arrays in drivers, SOS and SPS | Done |
-| NMEA sensor driver | Done |
+| Secure HTTP and Fine grained permissions | Done |
 | Optimizations for video | Done |
-
+| NMEA sensor driver | Done |
 
 ## Release 1.2, 02/2017
 
