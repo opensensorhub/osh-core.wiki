@@ -15,7 +15,7 @@ The following steps are planned for the next releases of SensorHub :
 | Initial design documentation | Done |
 
 
-## [Release 1.0](https://github.com/sensiasoft/sensorhub/releases/tag/v1.0-beta), 03/2015
+## [Release 1.0](https://github.com/sensiasoft/sensorhub/releases/tag/v1.0), 03/2015
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
@@ -30,35 +30,35 @@ The following steps are planned for the next releases of SensorHub :
 | Web-client for sending commands | see [swe-client](https://github.com/mikebotts/swe-client) |
 
 
-## Release 1.1, 05/2015
+## [Release 1.1]((https://github.com/sensiasoft/sensorhub/releases/tag/v1.1.0)), 09/2016
+
+| **Activity** | **Status** |
+| :----------- | ---------- |
+| Full Feature of Interest Support | Done |
+| Admin web-client (Vaadin) | Done |
+| Support for sensor arrays in drivers, SOS and SPS | Done |
+| NMEA sensor driver | Done |
+| Optimizations for video | Done |
+
+
+## Release 1.2, 02/2017
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
 | Full support for xlink lazy loading in SWE bindings | Started |
 | Advanced SensorML 2.0 implementation (configuration & inheritance) | Started |
-| Full Feature of Interest Support | Started |
-| Admin web-client (based on Vaadin) | Started |
-| Support for sensor arrays in drivers, SOS and SPS | - |
-
-
-## Release 1.2, 07/2015
-
-| **Activity** | **Status** |
-| :----------- | ---------- |
-| Web editor for SensorML process metadata | - |
-| Generic USB camera (UVC) sensor driver | - |
-| NMEA sensor driver | - |
+| Sensor registration in SPS | 50% |
+| Direct tasking sessions in SPS | Started |
+| Web editor for SensorML process metadata | 80% |
 | Monitoring charts for web admin | Started |
-| Optimizations for video | Started |
 
 
 ## Release 2.X, ???
 
 | **Activity** | **Status** |
 | :----------- | ---------- |
-| PostgreSQL binding for persistence | - |
-| WFS 2.0 web service | - |
-| Remote code upload for plugins | - |
+| Online plugin repository | - |
+| Install plugin remotely | - |
 | Local ontology service | - |
 | P2P discovery & notification services | - |
 | OSGI bundle management | Started |
