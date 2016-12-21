@@ -26,8 +26,6 @@ The following steps are planned for the next releases of SensorHub :
 | Android APK release | Done |
 | Example Android sensor driver | Done |
 | Example Video4Linux camera driver | Done |
-| Web-client for viewing SOS data | see [swe-client](https://github.com/mikebotts/swe-client) |
-| Web-client for sending commands | see [swe-client](https://github.com/mikebotts/swe-client) |
 
 
 ## [Release 1.1](https://github.com/opensensorhub/osh-core/releases/tag/v1.1.0), 09/2016
