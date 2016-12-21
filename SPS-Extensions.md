@@ -42,7 +42,7 @@ Below is a UML sequence diagram illustrating these different phases:
 
 ## Sensor Registration
 
-This extension is to allow a sensor to register itself with an SPS endpoint (we'll call that SPS-T), much like it can register itself to an SOS-T endpoint.
+This extension is to allow a sensor to register itself with an SPS endpoint (we'll call that SPS-T), much like it can register itself to an SOS-T endpoint. 
 
 1. A sensor registers with a remote SPS-T endpoint using **InsertSensor** (same as SOS operation, already in the common SWES namespace).
 
@@ -51,6 +51,8 @@ This extension is to allow a sensor to register itself with an SPS endpoint (we'
 3. The actual command stream is initiated when the sensors issues a **ConnectTasking** using Websocket.
 
 4. SPS capabilities are then updated with a new offering and clients can start submitting commands that will be forwarded to the sensor by the SPS server.
+
+The first advantage of these new operations is that the SPS-T server can be completely generic (no need for specific local sensor drivers) since it just forwards SWE common encoded messages to the sensor. The second advantage is that the sensor itself doesn't need to run an HTTP server and can reside behind a firewall or NAT since it initiates the persistent connection (rather than accepting incoming HTTP requests).
 
 Below is a UML sequence diagram illustrating these different phases:
 
