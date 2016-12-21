@@ -1,5 +1,3 @@
-# SPS Extensions
-
 Several extensions of the [Sensor Planning Service (SPS)](http://www.opengeospatial.org/standards/sps) are implemented in OSH:
 
 ## Command Streams 
