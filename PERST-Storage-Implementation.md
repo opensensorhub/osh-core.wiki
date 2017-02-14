@@ -1,10 +1,12 @@
 Observation Storage
 
 ![PERST Storage](http://g.gravizo.com/g?
+interface IPersistent {}
+interface IModule {}
 /**
 *@opt all
 */
-class BasicStorageImpl {
+class BasicStorageImpl implements IModule {
   protected Persistent root;
 }
 /**
@@ -23,7 +25,7 @@ class MultiStorageImpl extends ObsStorageImpl {
 *@opt all
 *@composed 1 - n TimeSeriesImpl
 */
-class BasicStorageRoot {
+class BasicStorageRoot implements IPersistent {
   protected Index descriptionTimeIndex;
   protected Map dataStores; 
 }
@@ -31,14 +33,16 @@ class BasicStorageRoot {
 *@opt all
 *@composed 1 - n ObsSeriesImpl
 */
-class ObsStorageRoot extends BasicStorageRoot {
+class ObsStorageRoot extends BasicStorageRoot implements IPersistent {
   protected FeatureStoreImpl featureStore;
 }
 /**
 *@opt all
 *@composed 1 - n ObsStorageRoot
 */
-class MultiStorageRoot {
+class MultiStorageRoot implements IPersistent {
   protected Map obsStores;
 }
+class TimeSeriesImpl implements IPersistent {}
+class ObsSeriesImpl implements IPersistent {}
 )
