@@ -40,9 +40,5 @@ class ObsStorageRoot extends BasicStorageRoot {
 */
 class MultiStorageRoot {
   protected Map obsStores;
-}/**
-*@opt all
-*/
-class TimeSeriesImpl {  
 }
 )
