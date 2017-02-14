@@ -1,4 +1,4 @@
-Observation Storage
+PERST Storage Classes
 
 ![PERST Storage](http://g.gravizo.com/g?
 interface IPersistent {}
