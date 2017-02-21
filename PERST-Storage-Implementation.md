@@ -117,7 +117,6 @@ Query by record type, FOI ID and time range (only possible with ObsStorage):
   @enduml;
 )
 
-<sup>+ Foi periods are trimmed by applying the intersection operator with the requested time range and ordered temporally</sup>
-
+<sup>+ Foi periods are trimmed by applying the intersection operator with the requested time range and ordered temporally</sup><br/>
 <sup>++ Range queries are actually done for each period in sequence</sup>
 
