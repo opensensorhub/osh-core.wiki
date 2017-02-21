@@ -62,11 +62,11 @@ class ObsSeriesImpl extends TimeSeriesImpl {
 
 There are various indexes used in the different classes listed above.
 
-- Time series (data stores) are indexed by name (corresponding to record name) in BasicStorageRoot and ObsStorageRoot
+- Time series (dataStores) are indexed by name (corresponding to record name) in BasicStorageRoot and ObsStorageRoot
 - Data records are indexed by time stamp in TimeSeriesImpl (and ObsSeriesImpl) 
 - Features of Interest are indexed by ID and geometry in FeatureStoreImpl
 - Foi periods are indexed by feature ID in FoiTimesStoreImpl
-- Producers are indexed by ID in MultiStorageRoot
+- Producers (obsStores) are indexed by ID in MultiStorageRoot
 
 ## Sequence
 
