@@ -13,6 +13,12 @@ SOS needs to expose the following resources:
   * Data Streams
 
 
+## Resource Model
+
+### Offerings
+
+
+
 ## URL
 
 The following URL hierarchy can be used to access SOS resources in a REST fashion:
@@ -21,11 +27,11 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 | - | - | - | ------------- |
 | sos/v2.0/rest | | | capabilities resource |
 |               | offerings | | offering |
-|               |           | sensor | sensor description as SML-JSON |
+|               |           | procedure | sensor (or sensor network) description as SML-JSON |
 |               |           | fois | features as GeoJSON |
 |               |           | observations | observations as OM-JSON |
 |               |           | datastreams | stream description as SWE-JSON |
-|               |           | 
+|               |           | datastreams('')/data 
 
 
 ### Filtering
@@ -37,10 +43,14 @@ Access a given resource by id with ResourceType('id'), e.g.
 fois('myf01')
 sensors('mysensor01')
 
-spatial filter = only bbox
+
+#### Spatial Filter
+
 fois?bbox=lat,lon,lat,lon
 
-temporal filter
+
+#### Temporal Filter
+
 datastreams('')?time=iso/iso
 
 
