@@ -8,7 +8,7 @@ SOS needs to expose the following resources:
   * Service Capabilities (service info, offerings?)
   * Offerings
   * Sensor Descriptions
-  * Features Of Interest (GeoJSON w/ CRS)
+  * Features of Interest (GeoJSON w/ CRS)
   * Observations
   * Data Streams
 
@@ -20,9 +20,27 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 | URL |   |   | Resource Type |
 | - | - | - | ------------- |
 | sos/v2.0/rest | | | capabilities resource |
-| | offerings/{id} | | offering |
-| | | sensors | sensor description as SML-JSON |
-| | | fois | feature as GeoJSON |
+|               | offerings | | offering |
+|               |           | sensor | sensor description as SML-JSON |
+|               |           | fois | features as GeoJSON |
+|               |           | observations | observations as OM-JSON |
+|               |           | datastreams | stream description as SWE-JSON |
+|               |           | 
 
 
-### 
+### Filtering
+
+Follow OData conventions.
+
+Access a given resource by id with ResourceType('id'), e.g.
+
+fois('myf01')
+sensors('mysensor01')
+
+spatial filter = only bbox
+fois?bbox=lat,lon,lat,lon
+
+temporal filter
+datastreams('')?time=iso/iso
+
+
