@@ -26,12 +26,17 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 | URL |   |   | Resource Type | Filtering |
 | - | - | - | - | - |
 | sos/v2.0/rest | | | capabilities resource |  |
-|               | offerings (sensors) |           | Offering |
-|               |           | procedureDescription (desc) | Sensor (or sensor network) description as SML-JSON | time |
-|               |           | featuresOfInterest (fois) | Features as GeoJSON | time, geo |
-|               |           | observations (obs) | Observations as OM-JSON | time, obs, foi, geo |
-|               |           | resultStreams (streams) | Stream description as SWE-JSON | |
-|               |           | resultStreams/data | SWE encoded records (csv, json or binary) | time, obs, foi, geo |  
+|               | offerings (procedures) |           | Offering[] |
+|               | offerings/{id} |           | Offering |
+|               |           | procedureDescriptions (desc) | AbstractProcess[] as SML-JSON | time |
+|               |           | procedureDescriptions/{idx} | AbstractProcess as SML-JSON |  |
+|               |           | featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo |
+|               |           | featuresOfInterest/{id} | Feature as GeoJSON |  |
+|               |           | observations (obs) | Observation[] as OM-JSON | time, obs, foi, geo |
+|               |           | observations/{id} | Observation as OM-JSON |  |
+|               |           | resultStreams (streams) | DataStream[] as SWE-JSON | |
+|               |           | resultStreams/{name} | DataStream as SWE-JSON | time, obs, foi, geo |
+|               |           | resultStreams/{name}/data | SWE encoded records (csv, json or binary) | time, obs, foi, geo |  
 
 
 ### Filtering
