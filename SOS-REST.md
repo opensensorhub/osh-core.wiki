@@ -47,6 +47,7 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 {
   "title": "service title",
   "abstract": "service abstract",
+  "keywords": [],
   "serviceType": "SOS-REST",
   "version": "2.0.0",
   "profiles": [],
@@ -60,7 +61,10 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
         ...
       }
     }
-  }
+  },
+  "@procedures": "./procedures",
+  "@featuresOfInterest": "./fois",
+  "@observations": "./obs"
 }
 ```
 
@@ -76,7 +80,7 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
   "@descriptionHistory": "./desc",
   "@featuresOfInterest": "./fois",
   "@observations": "./obs",
-  "@resultStreams": "./streams"
+  "@dataStreams": "./streams"
 }
 ```
 
