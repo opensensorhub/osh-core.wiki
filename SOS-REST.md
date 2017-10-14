@@ -37,9 +37,9 @@ Root is http://domain/endpoint/v2
 |           | /dataStreams/{id}/past | SWE Record[] (csv, json or binary) | time, foi, obsprop, geo |
 |           | /dataStreams/{id}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
 |           | /dataStreams/{id}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
-| /featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo, text |  |
+| /featuresOfInterest (fois) | Feature[] as GeoJSON | proc, geo, time, text |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
-| /observations (obs) | Observation[] as OM-JSON | time, foi, obsprop, geo |
+| /observations (obs) | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
 | /observations/{id} | Observation as OM-JSON |  |
 
 
