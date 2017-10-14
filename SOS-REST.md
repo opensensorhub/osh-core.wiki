@@ -120,8 +120,10 @@ streams/weather/realtime
 
 ## Websocket connections
 
-Websocket connections can be made on dataStreams/{name}/data URLs with the same filter as regular HTTP connections.
+Websocket connections can be made on `*/streams/{name}/live` URLs with the same filter as regular HTTP connections.
 
-Websocket is recommended as an alternative to long 
+The replay extension also allows websocket connections on `*/streams/{name}/past` URLsto replay data at a particular speed.
+
+HTTP streaming connections are also possible on stream URLs. 
 
 
