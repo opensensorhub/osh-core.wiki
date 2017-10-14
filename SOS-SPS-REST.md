@@ -1,4 +1,4 @@
-# REST Bindings for SOS
+# REST Bindings for SOS/SPS
 
 ## Requirements
 
@@ -10,6 +10,11 @@ SOS needs to expose the following resources:
   * Features of Interest (GeoJSON w/ CRS)
   * Observations
   * Data Streams
+
+In addition, SPS needs to expose:
+
+  * Tasks and their status
+  * Control Streams 
 
 
 ## URLs
@@ -32,11 +37,18 @@ Root is http://domain/endpoint/v2
 |           | /observations (obs) | Observation[] as OM-JSON | time, foi, obsprop, geo |
 |           | /observations/{id} | Observation as OM-JSON |  |
 |           | /observations/latest | Observation as OM-JSON |  |
-|           | /dataStreams (streams) | DataStream[] as SWE-JSON | |
-|           | /dataStreams/{id**} | DataStream as SWE-JSON | |
+|           | /dataStreams (streams) | DataStream[] as SWE-JSON |  |
+|           | /dataStreams/{id**} | DataStream as SWE-JSON |  |
 |           | /dataStreams/{id}/past | SWE Record[] (csv, json or binary) | time, foi, obsprop, geo |
 |           | /dataStreams/{id}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
 |           | /dataStreams/{id}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
+| For Tasking | | | |
+|           | /tasks | Task[] | time |
+|           | /tasks/{id} | Task |  |
+|           | /tasks/{id}/status | TaskStatus |  |
+|           | /controlStreams/{id} | DataStream as SWE-JSON |  |
+|           | /controlStreams/{id}/ | DataStream as SWE-JSON |  |
+
 | /featuresOfInterest (fois) | Feature[] as GeoJSON | proc, geo, time, text |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
 | /observations (obs) | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
