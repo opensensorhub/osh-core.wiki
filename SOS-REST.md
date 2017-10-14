@@ -1,6 +1,6 @@
-## REST Bindings for SOS
+# REST Bindings for SOS
 
-### Requirements
+## Requirements
 
 SOS needs to expose the following resources:
 
@@ -25,26 +25,28 @@ Root is http://domain/endpoint/v2
 | /procedures/{id}|           | Procedure             |  |
 |           | /descriptionHistory (desc) | AbstractProcess[] as SML-JSON | time |
 |           | /descriptionHistory/latest | AbstractProcess as SML-JSON |  |
-|           | /descriptionHistory/{idx} | AbstractProcess as SML-JSON |  |
+|           | /descriptionHistory/{idx*} | AbstractProcess as SML-JSON |  |
 |           | /featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo |
+|           | /featuresOfInterest/latest | Feature[] as GeoJSON | geo |
 |           | /featuresOfInterest/{id} | Feature as GeoJSON |  |
-|           | /featuresOfInterest/current | Feature as GeoJSON |  |
 |           | /observations (obs) | Observation[] as OM-JSON | time, obs, foi, geo |
 |           | /observations/{id} | Observation as OM-JSON |  |
 |           | /observations/latest | Observation as OM-JSON |  |
 |           | /dataStreams (streams) | DataStream[] as SWE-JSON | |
 |           | /dataStreams/{name**} | DataStream as SWE-JSON | |
-|           | /dataStreams/{name}/data | SWE encoded records (csv, json or binary) | time, foi, obs, geo |
-|           | /dataStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obs |
+|           | /dataStreams/{name}/historical | SWE encoded records (csv, json or binary) | time, foi, obs, geo |
+|           | /dataStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obs, geo |
+|           | /dataStreams/{name}/live | SWE encoded records (csv, json or binary) | foi, obs, geo |
 | /featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
 | /observations (obs) | Observation[] as OM-JSON | time, obs, foi, geo |
 | /observations/{id} | Observation as OM-JSON |  |
 
-
+* idx is 0 for latest, and increment as we're going back in time
 ** reserved data stream names: 'location', 'status'
 
-### Resources
+
+## Resources
 
 **Service Info**
 
@@ -91,19 +93,24 @@ Root is http://domain/endpoint/v2
 ```
 
 
-
-### Filtering
+## Filtering
 
 Follow OData or OpenSearch convention?
-
 
 #### Spatial Filter
 
 fois?bbox=lat,lon,lat,lon
 
-
 #### Temporal Filter
 
-streams/weather?time=iso/iso
+streams/weather/historical?time=iso/iso
+streams/weather/realtime
+
+
+## Websocket connections
+
+Websocket connections can be made on dataStreams/{name}/data URLs with the same filter as regular HTTP connections.
+
+Websocket is recommended as an alternative to long 
 
 
