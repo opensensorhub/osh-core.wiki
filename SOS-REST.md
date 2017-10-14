@@ -20,9 +20,9 @@ Root is http://domain/endpoint/v2
 
 | URL |   | Resource Type | Filtering |
 | - | - | - | - |
-| /               |           | Service Info |  |
-| /procedures     |           | Procedure[]           |  |
-| /procedures/{id}|           | Procedure             |  |
+| /               |  | Service Info |  |
+| /procedures     |  | Procedure[]  | time (of availability), geo, keywords  |
+| /procedures/{id}|  | Procedure    |  |
 |           | /descriptionHistory (desc) | AbstractProcess[] as SML-JSON | time |
 |           | /descriptionHistory/latest | AbstractProcess as SML-JSON |  |
 |           | /descriptionHistory/{idx*} | AbstractProcess as SML-JSON |  |
@@ -83,8 +83,9 @@ Root is http://domain/endpoint/v2
   "name": "procedure/offering name",
   "description": "procedure/offering description",
   "keywords": [],
-  "observationTypes": [],
   "observableProperties": [],
+  "observedArea": { GeoJSON Geometry }
+  "observationTypes": [],
   "@descriptionHistory": "./desc",
   "@featuresOfInterest": "./fois",
   "@observations": "./obs",
