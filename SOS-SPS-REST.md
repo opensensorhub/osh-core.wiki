@@ -43,12 +43,12 @@ Root is http://domain/endpoint/v2
 |           | /dataStreams/{id}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
 |           | /dataStreams/{id}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
 | For Tasking | | | |
+|           | /controlStreams | DataStream[] as SWE-JSON |  |
+|           | /controlStreams/{id} | DataStream as SWE-JSON |  |
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
-|           | /controlStreams/{id} | DataStream as SWE-JSON |  |
-|           | /controlStreams/{id}/ | DataStream as SWE-JSON |  |
-
+|           | /tasks/{id}/stream | POST SWE Record |  |
 | /featuresOfInterest (fois) | Feature[] as GeoJSON | proc, geo, time, text |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
 | /observations (obs) | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
@@ -157,6 +157,29 @@ A GeoJSON Feature object
     "application/json"
   ]
 }
+```
+
+**Task**
+
+```json
+{
+  "numId": "1",
+  "statusReport": {
+    "estimatedToC": "2017-04-23T12:23:12Z",
+    "lastEvent": "",
+    "percentCompletion": "50",
+    "procedure": "urn:sensor:0001",
+    "requestStatus": "ACCEPTED",
+    "statusMessage": "no problem so far",
+    "taskStatus": "IN-PROGRESS",
+    "updateTime": "2017-04-22T12:00:00Z",
+    "parameters": {
+      "pan": 12.5,
+      "tilt": -15.6 
+    }
+  }
+}
+```
 
 
 ## Transactions
