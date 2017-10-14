@@ -49,7 +49,6 @@ Root is http://domain/endpoint/v2
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
-|           | /tasks/{id}/stream | POST SWE Record |  |
 | /featuresOfInterest (fois) | Feature[] as GeoJSON | proc, geo, time, text |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
 | /observations (obs) | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
