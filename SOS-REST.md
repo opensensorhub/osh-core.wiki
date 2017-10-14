@@ -1,7 +1,6 @@
 ## REST Bindings for SOS
 
-
-### Resources
+### Requirements
 
 SOS needs to expose the following resources:
 
@@ -11,12 +10,6 @@ SOS needs to expose the following resources:
   * Features of Interest (GeoJSON w/ CRS)
   * Observations
   * Data Streams
-
-
-## Resource Model
-
-### Offerings
-
 
 
 ## URLs
@@ -66,7 +59,7 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
     }
   }
 }
-
+```
 
 **Procedure/Offering**
 
