@@ -99,6 +99,7 @@ Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois,
       [100.0, 0.0]
     ]]
   },
+  "groupID": "urn:network:001",
   "observationTypes": [],
   "@descriptionHistory": "./desc",
   "@featuresOfInterest": "./fois",
@@ -120,11 +121,11 @@ A GeoJSON Feature object
 {
   "type": "Feature",
   "geometry": {
-  "type": "Point",
-     "coordinates": [102.0, 0.5]
+    "type": "Point",
+    "coordinates": [102.0, 0.5]
   },
   "properties": {
-     "prop0": "value0"
+    "prop0": "value0"
   }
 }
 ```
@@ -170,11 +171,12 @@ streams/weather/realtime
 
 ## Websocket extension
 
-Websocket connections can be made on `*/streams/{id}/live` URLs with the same filter as regular HTTP connections.
+Websocket connections can be made on `*/streams/{id}/live` URLs with the same filter as regular HTTP connections. (In the core, only HTTP streaming connections are possible on live stream URLs).
 
-The replay extension also allows websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
+The replay extension allows HTTP streaming and websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
 
-HTTP streaming connections are also possible on stream URLs. 
+Websocket connections are also possible on collections to get notified of additions/deletions.
+
 
 TODO: think about multiplexing websocket connections
 
