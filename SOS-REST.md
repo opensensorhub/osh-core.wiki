@@ -94,12 +94,7 @@ Root is http://domain/endpoint/v2
 
 ### Filtering
 
-Follow OData conventions.
-
-Access a given resource by id with ResourceType('id'), e.g.
-
-fois('myf01')
-sensors('mysensor01')
+Follow OData or OpenSearch convention?
 
 
 #### Spatial Filter
