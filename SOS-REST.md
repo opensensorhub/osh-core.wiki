@@ -34,9 +34,9 @@ Root is http://domain/endpoint/v2
 |           | /observations/latest | Observation as OM-JSON |  |
 |           | /dataStreams (streams) | DataStream[] as SWE-JSON | |
 |           | /dataStreams/{name**} | DataStream as SWE-JSON | |
-|           | /dataStreams/{name}/past | SWE encoded records (csv, json or binary) | time, foi, obsprop, geo |
-|           | /dataStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obsprop, geo |
-|           | /dataStreams/{name}/live | SWE encoded records (csv, json or binary) | foi, obsprop, geo |
+|           | /dataStreams/{name}/past | SWE Record[] (csv, json or binary) | time, foi, obsprop, geo |
+|           | /dataStreams/{name}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
+|           | /dataStreams/{name}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
 | /featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo, text |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
 | /observations (obs) | Observation[] as OM-JSON | time, foi, obsprop, geo |
@@ -47,6 +47,7 @@ Root is http://domain/endpoint/v2
 
 ** reserved data stream names: 'location', 'status'
 
+Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records). 
 
 ## Resources
 
