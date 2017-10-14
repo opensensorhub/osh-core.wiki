@@ -84,7 +84,15 @@ Root is http://domain/endpoint/v2
   "description": "procedure/offering description",
   "keywords": [],
   "observableProperties": [],
-  "observedArea": { GeoJSON Geometry }
+  "observedArea": {
+    "type": "Polygon",
+    "coordinates": [[
+      [100.0, 0.0],
+      [101.0, 0.0],
+      [101.0, 1.0],
+      [100.0, 0.0]
+    ]]
+  },
   "observationTypes": [],
   "@descriptionHistory": "./desc",
   "@featuresOfInterest": "./fois",
