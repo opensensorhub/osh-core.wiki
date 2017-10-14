@@ -19,13 +19,13 @@ SOS needs to expose the following resources:
 
 
 
-## URL
+## URLs
 
 The following URL hierarchy can be used to access SOS resources in a REST fashion:
 
 | URL |   |   | Resource Type | Filtering |
 | - | - | - | - | - |
-| sos/v2.0/rest |                 |           | Service Provider Info |  |
+| sos/v2.0/rest |                 |           | Service Info |  |
 |               | procedures      |           | Procedure[]           |  |
 |               | procedures/{id} |           | Procedure             |  |
 |               |           | descriptionHistory (desc) | AbstractProcess[] as SML-JSON | time |
@@ -41,6 +41,49 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 |               |           | resultStreams/{name} | DataStream as SWE-JSON | time, obs, foi, geo |
 |               |           | resultStreams/{name}/data | SWE encoded records (csv, json or binary) | time, obs, foi, geo |
 |               |           | resultStreams/{name}/latest | latest SWE record (csv, json or binary) | obs |
+
+
+### Resources
+
+**Service Info**
+
+```json
+{
+  "title": "service title",
+  "abstract": "service abstract",
+  "serviceType": "SOS-REST",
+  "version": "2.0.0",
+  "profiles": [],
+  "fees": "",
+  "accessConstraints": "",
+  "provider": {
+    "name": "company name",
+    "contactInfo": {
+      "individualName": "Bob Jones",
+      "address": {
+        ...
+      }
+    }
+  }
+}
+
+
+**Procedure/Offering**
+
+```json
+{
+  "id": "local_id";
+  "name": "procedure/offering name",
+  "description": "procedure/offering description",
+  "keywords": [],
+  "observationTypes": [],
+  "@descriptionHistory": "./desc",
+  "@featuresOfInterest": "./fois",
+  "@observations": "./obs",
+  "@resultStreams": "./streams"
+}
+```
+
 
 
 ### Filtering
