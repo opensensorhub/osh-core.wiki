@@ -43,9 +43,9 @@ Root is http://domain/endpoint/v2
 |           | /dataStreams/{id}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
 |           | /dataStreams/{id}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
 | For Tasking | | | |
-|           | /controlStreams | DataStream[] as SWE-JSON |  |
-|           | /controlStreams/{id} | DataStream as SWE-JSON |  |
-|           | /controlStreams/{id}/live | POST SWE Record as json |  |
+|           | /commandInputs | DataStream[] as SWE-JSON |  |
+|           | /commandInputs/{id} | DataStream as SWE-JSON |  |
+|           | /commandInputs/{id}/live | POST SWE Record as json |  |
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
@@ -164,7 +164,7 @@ A GeoJSON Feature object
 ```json
 {
   "numId": "1",
-  "statusReport": {
+  "status": {
     "estimatedToC": "2017-04-23T12:23:12Z",
     "lastEvent": "",
     "percentCompletion": "50",
@@ -173,6 +173,7 @@ A GeoJSON Feature object
     "statusMessage": "no problem so far",
     "taskStatus": "IN-PROGRESS",
     "updateTime": "2017-04-22T12:00:00Z",
+    "taskingInput": "input id",
     "taskingParameters": {
       "pan": 12.5,
       "tilt": -15.6 
@@ -210,7 +211,7 @@ Websocket connections can be made on `*/dataStreams/{id}/live` URLs with the sam
 
 The replay extension allows HTTP streaming and websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
 
-Websocket connections can also be used for tasking by connecting to `*/controlStreams/{id}/live` URLs with an authorized task/session ID. Websocket allows for text/csv and binary encoded tasking messages.
+Websocket connections can also be used for tasking by connecting to `*/commandInputs/{id}/live` URLs with an authorized task/session ID. Websocket allows for text/csv and binary encoded tasking messages.
 
 Websocket connections are also possible on collections to get notified of additions/deletions.
 
