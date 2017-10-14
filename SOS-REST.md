@@ -72,7 +72,7 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 
 ```json
 {
-  "id": "local_id";
+  "id": "local_id",
   "name": "procedure/offering name",
   "description": "procedure/offering description",
   "keywords": [],
