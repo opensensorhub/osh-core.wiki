@@ -206,9 +206,11 @@ streams/weather/realtime
 
 ## Websocket extension
 
-Websocket connections can be made on `*/streams/{id}/live` URLs with the same filter as regular HTTP connections. (In the core, only HTTP streaming connections are possible on live stream URLs).
+Websocket connections can be made on `*/dataStreams/{id}/live` URLs with the same filter as regular HTTP connections. (In the core, only HTTP streaming connections are possible on live stream URLs).
 
 The replay extension allows HTTP streaming and websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
+
+Websocket connections can also be used for tasking by connecting to `*/controlStreams/{id}/live` URLs with an authorized task/session ID.
 
 Websocket connections are also possible on collections to get notified of additions/deletions.
 
