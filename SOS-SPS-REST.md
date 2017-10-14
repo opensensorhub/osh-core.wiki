@@ -174,7 +174,7 @@ A GeoJSON Feature object
     "statusMessage": "no problem so far",
     "taskStatus": "IN-PROGRESS",
     "updateTime": "2017-04-22T12:00:00Z",
-    "parameters": {
+    "taskingParameters": {
       "pan": 12.5,
       "tilt": -15.6 
     }
