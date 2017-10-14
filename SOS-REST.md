@@ -16,27 +16,29 @@ SOS needs to expose the following resources:
 
 The following URL hierarchy can be used to access SOS resources in a REST fashion:
 
-| URL |   |   | Resource Type | Filtering |
-| - | - | - | - | - |
-| sos/v2.0/rest |                 |           | Service Info |  |
-|               | procedures      |           | Procedure[]           |  |
-|               | procedures/{id} |           | Procedure             |  |
-|               |           | descriptionHistory (desc) | AbstractProcess[] as SML-JSON | time |
-|               |           | descriptionHistory/latest | AbstractProcess as SML-JSON |  |
-|               |           | descriptionHistory/{idx} | AbstractProcess as SML-JSON |  |
-|               |           | featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo |
-|               |           | featuresOfInterest/{id} | Feature as GeoJSON |  |
-|               |           | featuresOfInterest/current | Feature as GeoJSON |  |
-|               |           | observations (obs) | Observation[] as OM-JSON | time, obs, foi, geo |
-|               |           | observations/{id} | Observation as OM-JSON |  |
-|               |           | observations/latest | Observation as OM-JSON |  |
-|               |           | dataStreams (streams) | DataStream[] as SWE-JSON | |
-|               |           | dataStreams/{name} | DataStream as SWE-JSON | |
-|               |           | dataStreams/{name}/data | SWE encoded records (csv, json or binary) | time, foi, obs, geo |
-|               |           | dataStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obs |
-|               |           | dataStreams/location | DataStream as SWE-JSON | |
-|               |           | dataStreams/location/data | SWE encoded records (csv, json or binary) | time, foi, geo |
-|               |           | dataStreams/location/latest | SWE encoded records (csv, json or binary) | foi |
+Root is http://domain/endpoint/v2
+
+| URL |   | Resource Type | Filtering |
+| - | - | - | - |
+|                 |           | Service Info |  |
+| procedures      |           | Procedure[]           |  |
+| procedures/{id} |           | Procedure             |  |
+|           | descriptionHistory (desc) | AbstractProcess[] as SML-JSON | time |
+|           | descriptionHistory/latest | AbstractProcess as SML-JSON |  |
+|           | descriptionHistory/{idx} | AbstractProcess as SML-JSON |  |
+|           | featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo |
+|           | featuresOfInterest/{id} | Feature as GeoJSON |  |
+|           | featuresOfInterest/current | Feature as GeoJSON |  |
+|           | observations (obs) | Observation[] as OM-JSON | time, obs, foi, geo |
+|           | observations/{id} | Observation as OM-JSON |  |
+|           | observations/latest | Observation as OM-JSON |  |
+|           | dataStreams (streams) | DataStream[] as SWE-JSON | |
+|           | dataStreams/{name} | DataStream as SWE-JSON | |
+|           | dataStreams/{name}/data | SWE encoded records (csv, json or binary) | time, foi, obs, geo |
+|           | dataStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obs |
+|           | dataStreams/location | DataStream as SWE-JSON | |
+|           | dataStreams/location/data | SWE encoded records (csv, json or binary) | time, foi, geo |
+|           | dataStreams/location/latest | SWE encoded records (csv, json or binary) | foi |
 
 
 ### Resources
