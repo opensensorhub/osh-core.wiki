@@ -45,6 +45,7 @@ Root is http://domain/endpoint/v2
 | For Tasking | | | |
 |           | /controlStreams | DataStream[] as SWE-JSON |  |
 |           | /controlStreams/{id} | DataStream as SWE-JSON |  |
+|           | /controlStreams/{id}/live | POST SWE Record as json |  |
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
@@ -210,7 +211,7 @@ Websocket connections can be made on `*/dataStreams/{id}/live` URLs with the sam
 
 The replay extension allows HTTP streaming and websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
 
-Websocket connections can also be used for tasking by connecting to `*/controlStreams/{id}/live` URLs with an authorized task/session ID.
+Websocket connections can also be used for tasking by connecting to `*/controlStreams/{id}/live` URLs with an authorized task/session ID. Websocket allows for text/csv and binary encoded tasking messages.
 
 Websocket connections are also possible on collections to get notified of additions/deletions.
 
