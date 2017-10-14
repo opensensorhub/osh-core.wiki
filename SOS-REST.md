@@ -5,8 +5,8 @@
 SOS needs to expose the following resources:
 
   * Service Capabilities (service info, offerings?)
-  * Offerings
-  * Sensor Descriptions
+  * Procedures/Offerings
+  * Procedure Descriptions (history)
   * Features of Interest (GeoJSON w/ CRS)
   * Observations
   * Data Streams
@@ -33,21 +33,22 @@ Root is http://domain/endpoint/v2
 |           | /observations/{id} | Observation as OM-JSON |  |
 |           | /observations/latest | Observation as OM-JSON |  |
 |           | /dataStreams (streams) | DataStream[] as SWE-JSON | |
-|           | /dataStreams/{name**} | DataStream as SWE-JSON | |
-|           | /dataStreams/{name}/past | SWE Record[] (csv, json or binary) | time, foi, obsprop, geo |
-|           | /dataStreams/{name}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
-|           | /dataStreams/{name}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
+|           | /dataStreams/{id**} | DataStream as SWE-JSON | |
+|           | /dataStreams/{id}/past | SWE Record[] (csv, json or binary) | time, foi, obsprop, geo |
+|           | /dataStreams/{id}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
+|           | /dataStreams/{id}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
 | /featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo, text |  |
 | /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
 | /observations (obs) | Observation[] as OM-JSON | time, foi, obsprop, geo |
 | /observations/{id} | Observation as OM-JSON |  |
 
 
-* idx is 0 for latest, and increment as we're going back in time
+(*) idx is 0 for latest, and increment as we're going back in time
 
-** reserved data stream names: 'location', 'status'
+(**) reserved data stream names: 'location', 'status'
 
 Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records). 
+
 
 ## Resources
 
@@ -58,7 +59,7 @@ Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois,
   "title": "service title",
   "abstract": "service abstract",
   "keywords": [],
-  "serviceType": "SOS-REST",
+  "serviceType": "SOS",
   "version": "2.0.0",
   "profiles": [],
   "fees": "",
@@ -82,9 +83,11 @@ Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois,
 
 ```json
 {
-  "id": "local_id",
-  "name": "procedure/offering name",
-  "description": "procedure/offering description",
+  "numId": "1",
+  "id": "temp_sensors",
+  "uid": "urn:org:sensor:001",
+  "name": "Temp Network",
+  "description": "Network of air temperature sensors deployed across the city",
   "keywords": [],
   "observableProperties": [],
   "observedArea": {
@@ -104,6 +107,52 @@ Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois,
 }
 ```
 
+**AbstractProcess**
+
+A SML-JSON SimpleProcess, AggregateProcess, PhysicalComponent or PhysicalSystem object
+
+
+**Feature**
+
+A GeoJSON Feature object
+
+```json
+{
+  "type": "Feature",
+  "geometry": {
+  "type": "Point",
+     "coordinates": [102.0, 0.5]
+  },
+  "properties": {
+     "prop0": "value0"
+  }
+}
+```
+
+**DataStream**
+
+```json
+{
+  "numId": "1",
+  "name": "weather",
+  "components": {
+    "type": "DataRecord",
+    ...
+  },
+  "encodings": [
+    "text/csv",
+    "application/json"
+  ]
+}
+
+
+## Transactions
+
+New resources are created with a POST request on the parent collection, and updated with PATCH.
+
+Resources are deleted with a DELETE request using the ID or a filter on the collection
+
+
 
 ## Filtering
 
@@ -119,12 +168,19 @@ streams/weather/historical?time=iso/iso
 streams/weather/realtime
 
 
-## Websocket connections
+## Websocket extension
 
-Websocket connections can be made on `*/streams/{name}/live` URLs with the same filter as regular HTTP connections.
+Websocket connections can be made on `*/streams/{id}/live` URLs with the same filter as regular HTTP connections.
 
-The replay extension also allows websocket connections on `*/streams/{name}/past` URLsto replay data at a particular speed.
+The replay extension also allows websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
 
 HTTP streaming connections are also possible on stream URLs. 
+
+TODO: think about multiplexing websocket connections
+
+
+## MQTT extension
+
+MQTT connections can be made by using the URL path (up to the stream id) as the SUBSCRIBE topic (e.g. "org-name/procedures/temp_network/streams/temp"
 
 
