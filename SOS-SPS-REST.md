@@ -207,16 +207,48 @@ streams/weather/realtime
 
 ## Websocket extension
 
+#### Live Data
 Websocket connections can be made on `*/dataStreams/{id}/live` URLs with the same filter as regular HTTP connections. (In the core, only HTTP streaming connections are possible on live stream URLs).
 
+#### Historical Data
 The replay extension allows HTTP streaming and websocket connections on `*/streams/{id}/past` URLs to replay data at a particular speed.
 
+#### Commands
 Websocket connections can also be used for tasking by connecting to `*/commandInputs/{id}/live` URLs with an authorized task/session ID. Websocket allows for text/csv and binary encoded tasking messages.
 
-Websocket connections are also possible on collections to get notified of additions/deletions.
+#### Events
+Websocket connections are also possible on collections to get notified of additions/deletions/updates and on individual objects for deletions/updates.
 
+#### Websocket connections multiplexing
 
-TODO: think about multiplexing websocket connections
+Multiplexing websocket connections could be an efficient way to connect to entire dashboard/client to the service.
+
+It could be done by sending messages from client to server indicating what streams to connect/disconnect as maps of IDs to URLs:
+
+```json
+{
+  connect": {
+    "1", "org-name/procedures/1563/streams/1/live",
+    "2", "org-name/procedures/569/streams/1/live",
+    "3", "org-name/procedures/33/streams/1/live"
+  }
+}
+```
+
+The server would then respond by multiplexing all messages in the same connection prefixing them with a 2-bytes message ID, corresponding to the index in the array.
+
+It would even be possible to connect and/or disconnect sources dynamically w/o closing the websocket connection:
+
+```json
+{
+  connect": {
+    "4", "procedures/111/streams/1/live"
+  },
+  disconnect: ["1", "2"]
+}
+```
+
+URL paths could be relative to where the initial WS request was sent (i.e. at the root vs. on a particular procedure)
 
 
 ## MQTT extension
