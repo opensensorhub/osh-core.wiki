@@ -59,7 +59,7 @@ Root is http://domain/endpoint/v2
 
 (**) reserved data stream names: 'location', 'status'
 
-Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records). 
+Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records), using pageSize and pageToken query args. 
 
 
 ## Resources
