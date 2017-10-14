@@ -42,7 +42,9 @@ Root is http://domain/endpoint/v2
 | /observations (obs) | Observation[] as OM-JSON | time, obs, foi, geo |
 | /observations/{id} | Observation as OM-JSON |  |
 
+
 * idx is 0 for latest, and increment as we're going back in time
+
 ** reserved data stream names: 'location', 'status'
 
 
