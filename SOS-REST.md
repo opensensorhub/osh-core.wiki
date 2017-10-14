@@ -33,7 +33,7 @@ The following URL hierarchy can be used to access SOS resources in a REST fashio
 |               |           | dataStreams (streams) | DataStream[] as SWE-JSON | |
 |               |           | dataStreams/{name} | DataStream as SWE-JSON | |
 |               |           | dataStreams/{name}/data | SWE encoded records (csv, json or binary) | time, foi, obs, geo |
-|               |           | resultStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obs |
+|               |           | dataStreams/{name}/latest | latest SWE record (csv, json or binary) | foi, obs |
 |               |           | dataStreams/location | DataStream as SWE-JSON | |
 |               |           | dataStreams/location/data | SWE encoded records (csv, json or binary) | time, foi, geo |
 |               |           | dataStreams/location/latest | SWE encoded records (csv, json or binary) | foi |
