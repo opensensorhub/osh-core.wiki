@@ -49,7 +49,7 @@ Root is http://domain/endpoint/v2
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
-| /featuresOfInterest (fois) |  | Feature[] as GeoJSON | uid, text, geo, creation time, data time, proc |  |
+| /featuresOfInterest (fois) |  | Feature[] as GeoJSON | uid, text, type, geo, creation time, data time, proc, obsprop |  |
 | /featuresOfInterest/{id} |  | Feature as GeoJSON |  |  |
 | /observations (obs) |  | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
 | /observations/{id} |  | Observation as OM-JSON |  |
