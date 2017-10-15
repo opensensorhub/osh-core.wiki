@@ -221,13 +221,13 @@ Websocket connections are also possible on collections to get notified of additi
 
 #### Websocket connections multiplexing
 
-Multiplexing websocket connections could be an efficient way to connect to entire dashboard/client to the service.
+Displaying live data from multiple sensors in a dashboard requires many statefull Websocket connections with the server. Multiplexing Websocket connections could be an efficient way to achieve it.
 
 It could be done by sending messages from client to server indicating what streams to connect/disconnect as maps of IDs to URLs:
 
 ```json
 {
-  connect": {
+  "connect": {
     "1", "org-name/procedures/1563/streams/1/live",
     "2", "org-name/procedures/569/streams/1/live",
     "3", "org-name/procedures/33/streams/1/live"
