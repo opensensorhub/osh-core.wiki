@@ -88,9 +88,12 @@ Paging and counting is allowed on all collections (i.e. procedures, descriptionH
       }
     }
   },
-  "@procedures_url": "./procedures",
-  "@featuresOfInterest_url": "./fois",
-  "@observations_url": "./obs"
+  "links": {
+    "self": "http://.../",
+    "procedures": "http://.../procedures",
+    "featuresOfInterest": "http://.../fois",
+    "observations": "http://.../obs"
+  }
 }
 ```
 
