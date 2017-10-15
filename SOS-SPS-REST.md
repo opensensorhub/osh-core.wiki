@@ -237,9 +237,9 @@ It could be done by sending messages from client to server indicating what strea
 ```json
 {
   "connect": {
-    "1", "org-name/procedures/1563/streams/1/live",
-    "2", "org-name/procedures/569/streams/1/live",
-    "3", "org-name/procedures/33/streams/1/live"
+    "1": "org-name/procedures/1563/streams/1/live",
+    "2": "org-name/procedures/569/streams/1/live",
+    "3": "org-name/procedures/33/streams/1/live"
   }
 }
 ```
@@ -251,7 +251,7 @@ It would even be possible to connect and/or disconnect sources dynamically w/o c
 ```json
 {
   connect": {
-    "4", "procedures/111/streams/1/live"
+    "4": "procedures/111/streams/1/live"
   },
   disconnect: ["1", "2"]
 }
