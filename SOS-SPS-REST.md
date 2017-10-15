@@ -59,7 +59,7 @@ Root is http://domain/endpoint/v2
 
 (**) reserved data stream names: 'location', 'status'
 
-Paging is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records), using pageSize and pageToken query args. 
+Paging and counting is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records). Paging can be controlled by client using pageSize and pageToken query args, but the server can also impose a limit on the page size. 
 
 
 ## Resources
