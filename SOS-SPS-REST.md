@@ -64,6 +64,8 @@ Root is http://domain/endpoint/v2
 
 Paging and counting is allowed on all collections (i.e. procedures, descriptionHistory, fois, observations, records). Paging can be controlled by client using pageSize and pageToken query args, but the server can also impose a limit on the page size. 
 
+Counting Example: http://endpoint/observations/count?time=2017-01-01/2017-02-01
+
 
 ## Resources
 
