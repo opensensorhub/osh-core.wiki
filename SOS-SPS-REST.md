@@ -103,9 +103,9 @@ Paging and counting is allowed on all collections (i.e. procedures, descriptionH
 {
   "id": "unique integer id assigned by server",
   "uid": "urn:org:sensor:001",
-  "parentId": "urn:parentGroup:001",
   "name": "Temp Network",
   "description": "Network of air temperature sensors deployed across the city",
+  "type": "device/device group/processing/processing group",
   "tags": [],
   "observableProperties": [],
   "observedArea": {
@@ -119,11 +119,11 @@ Paging and counting is allowed on all collections (i.e. procedures, descriptionH
   },
   "observationTypes": [],
   "links": {
-    "self": "http://.../procedures/1",
-    "descriptionHistory": "http://.../procedures/1/desc",
-    "featuresOfInterest": "http://.../procedures/1/fois",
-    "observations": "http://.../procedures/1/obs",
-    "dataStreams": "http://.../procedures/1/streams"
+    "self": "http://.../procedures/56",
+    "descriptionHistory": "http://.../procedures/56/desc",
+    "featuresOfInterest": "http://.../procedures/56/fois",
+    "observations": "http://.../procedures/56/obs",
+    "dataStreams": "http://.../procedures/56/streams"
   }
 }
 ```
