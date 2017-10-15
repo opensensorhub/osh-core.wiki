@@ -49,10 +49,10 @@ Root is http://domain/endpoint/v2
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
-| /featuresOfInterest (fois) | Feature[] as GeoJSON | proc, geo, time, text |  |
-| /featuresOfInterest/{id} | Feature as GeoJSON |  |  |
-| /observations (obs) | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
-| /observations/{id} | Observation as OM-JSON |  |
+| /featuresOfInterest (fois) |  | Feature[] as GeoJSON | proc, geo, time, text |  |
+| /featuresOfInterest/{id} |  | Feature as GeoJSON |  |  |
+| /observations (obs) |  | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
+| /observations/{id} |  | Observation as OM-JSON |  |
 
 
 (*) idx is 0 for latest, and increment as we're going back in time
