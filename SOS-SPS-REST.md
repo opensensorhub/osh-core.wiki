@@ -43,9 +43,9 @@ Root is http://domain/endpoint/v2
 |           | /dataStreams/{id}/latest | SWE Record (csv, json or binary) | foi, obsprop, geo |
 |           | /dataStreams/{id}/live | SWE Record[] (csv, json or binary) | foi, obsprop, geo |
 | For Tasking | | | |
-|           | /commandInputs | DataStream[] as SWE-JSON |  |
-|           | /commandInputs/{id} | DataStream as SWE-JSON |  |
-|           | /commandInputs/{id}/live | POST SWE Record as json |  |
+|           | /taskingInputs | DataStream[] as SWE-JSON |  |
+|           | /taskingInputs/{id} | DataStream as SWE-JSON |  |
+|           | /taskingInputs/{id}/live | POST SWE Record as json |  |
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
