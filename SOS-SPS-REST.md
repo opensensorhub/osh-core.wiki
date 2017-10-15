@@ -88,9 +88,9 @@ Paging and counting is allowed on all collections (i.e. procedures, descriptionH
       }
     }
   },
-  "@procedures": "./procedures",
-  "@featuresOfInterest": "./fois",
-  "@observations": "./obs"
+  "@procedures_url": "./procedures",
+  "@featuresOfInterest_url": "./fois",
+  "@observations_url": "./obs"
 }
 ```
 
@@ -116,10 +116,13 @@ Paging and counting is allowed on all collections (i.e. procedures, descriptionH
     ]]
   },
   "observationTypes": [],
-  "@descriptionHistory": "./desc",
-  "@featuresOfInterest": "./fois",
-  "@observations": "./obs",
-  "@dataStreams": "./streams"
+  "links": {
+    "self": "http://.../procedures/1",
+    "descriptionHistory": "http://.../procedures/1/desc",
+    "featuresOfInterest": "http://.../procedures/1/fois",
+    "observations": "http://.../procedures/1/obs",
+    "dataStreams": "http://.../procedures/1/streams"
+  }
 }
 ```
 
