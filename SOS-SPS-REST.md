@@ -26,13 +26,13 @@ Root is http://domain/endpoint/v2
 | URL |   | Resource Type | Filtering |
 | - | - | - | - |
 | /               |  | Service Info |  |
-| /procedures     |  | Procedure[]  | time (of availability), geo, text |
+| /procedures     |  | Procedure[]  | uid, text, geo, creation time, data time, obsprop, procgroup |
 | /procedures/{id}|  | Procedure    |  |
 |           | /descriptionHistory (desc) | AbstractProcess[] as SML-JSON | time |
 |           | /descriptionHistory/latest | AbstractProcess as SML-JSON |  |
 |           | /descriptionHistory/{idx*} | AbstractProcess as SML-JSON |  |
-|           | /featuresOfInterest (fois) | Feature[] as GeoJSON | time, geo |
-|           | /featuresOfInterest/latest | Feature[] as GeoJSON | geo |
+|           | /featuresOfInterest (fois) | Feature[] as GeoJSON | geo, data time, obsprop |
+|           | /featuresOfInterest/latest | Feature[] as GeoJSON | geo, obsprop |
 |           | /featuresOfInterest/{id} | Feature as GeoJSON |  |
 |           | /observations (obs) | Observation[] as OM-JSON | time, foi, obsprop, geo |
 |           | /observations/{id} | Observation as OM-JSON |  |
@@ -49,7 +49,7 @@ Root is http://domain/endpoint/v2
 |           | /tasks | Task[] | time |
 |           | /tasks/{id} | Task |  |
 |           | /tasks/{id}/status | TaskStatus |  |
-| /featuresOfInterest (fois) |  | Feature[] as GeoJSON | proc, geo, time, text |  |
+| /featuresOfInterest (fois) |  | Feature[] as GeoJSON | uid, text, geo, creation time, data time, proc |  |
 | /featuresOfInterest/{id} |  | Feature as GeoJSON |  |  |
 | /observations (obs) |  | Observation[] as OM-JSON | time, proc, foi, obsprop, geo |
 | /observations/{id} |  | Observation as OM-JSON |  |
