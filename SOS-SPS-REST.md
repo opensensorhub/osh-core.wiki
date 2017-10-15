@@ -97,12 +97,11 @@ Paging and counting is allowed on all collections (i.e. procedures, descriptionH
 }
 ```
 
-**Procedure/Offering**
+**Procedure**
 
 ```json
 {
-  "numId": "1",
-  "id": "temp_sensors",
+  "id": "unique integer id assigned by server",
   "uid": "urn:org:sensor:001",
   "parentId": "urn:parentGroup:001",
   "name": "Temp Network",
