@@ -90,6 +90,8 @@ Counting Example: http://endpoint/observations/count?time=2017-01-01/2017-02-01
       }
     }
   },
+  "creationTime": "2017-01-01T12:30:00Z",
+  "lastModified": "2017-01-01T12:30:00Z",
   "links": {
     "self": "http://.../",
     "procedures": "http://.../procedures",
@@ -120,6 +122,8 @@ Counting Example: http://endpoint/observations/count?time=2017-01-01/2017-02-01
     ]]
   },
   "observationTypes": [],
+  "creationTime": "2017-01-01T12:30:00Z",
+  "lastModified": "2017-01-01T12:30:00Z",
   "links": {
     "self": "http://.../procedures/56",
     "descriptionHistory": "http://.../procedures/56/desc",
@@ -148,7 +152,9 @@ A GeoJSON Feature object
   },
   "properties": {
     "prop0": "value0"
-  }
+  },
+  "creationTime": "2017-01-01T12:30:00Z",
+  "lastModified": "2017-01-01T12:30:00Z"
 }
 ```
 
@@ -174,6 +180,8 @@ A GeoJSON Feature object
 ```json
 {
   "numId": "1",
+  "creationTime": "2017-01-01T12:30:00Z",
+  "lastModified": "2017-01-01T12:30:00Z",
   "status": {
     "estimatedToC": "2017-04-23T12:23:12Z",
     "lastEvent": "",
