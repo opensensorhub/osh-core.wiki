@@ -203,7 +203,7 @@ A GeoJSON Feature object
 
 ## Transactions
 
-New resources are created with a POST request on the parent collection, and updated with PATCH.
+New resources are created with a POST request on the parent collection, and updated with PUT or PATCH.
 
 Resources are deleted with a DELETE request using the ID or a filter on the collection
 
