@@ -42,10 +42,11 @@ As described above, these APIs have been separated from the Module API to improv
 
 
 
-
 ### Procedure Registry
 
-All *Data Producers* and other *Procedures* must be registered to the *Procedure Registry*, so they can be discovered by other OSH components. 
+All *Data Producers* and other *Procedures* that are enabled on the hub must be registered with the *Procedure Registry*, so they can be discovered by other OSH components.
+
+But note that the *Procedure Registry* only references live *Procedures*, i.e. the ones that are currently active on the hub. *Procedures* for which only historical data is available can only be discovered via the *Database Registry* that also acts as a federated database.
 
 
 ### DataStore API
