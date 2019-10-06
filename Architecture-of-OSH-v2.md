@@ -5,7 +5,7 @@ This page discusses API and architecture changes introduced in OSH v2.
 
 ### Decoupling
 
-Several improvements have been introduced in OSH v2 to reduce coupling between components. In particular, these changes will allow much more scalable deployments of OSH in private or public cloud infrastructure.
+Several improvements have been introduced in OSH v2 to reduce coupling between components. Among other things, these changes will allow much more scalable deployments of OSH in private or public cloud infrastructure.
 
 #### Module API vs Procedure API
 
