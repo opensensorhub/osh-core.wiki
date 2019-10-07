@@ -40,13 +40,15 @@ A new, more generic, *DataStore API* was also introduced to replace the old *Per
 
 As described above, these APIs have been separated from the Module API to improve flexibility.
 
+Specific APIs for "multi-source" producers have been simplified. Now, any data producer can generate data for multiple FOIs by simply inserting the FOI unique ID in the corresponding data event.
+
 
 
 ### Procedure Registry
 
 All *Data Producers* and other *Procedures* that are enabled on the hub must be registered with the *Procedure Registry*, so they can be discovered by other OSH components.
 
-But note that the *Procedure Registry* only references live *Procedures*, i.e. the ones that are currently active on the hub. *Procedures* for which only historical data is available can only be discovered via the *Database Registry* that also acts as a federated database.
+Note that the *Procedure Registry* only references live *Procedures*, i.e. the ones that are currently active on the hub. *Procedures* for which only historical data is available can only be discovered via the *Database Registry* that also acts as a federated database.
 
 
 ### DataStore API
