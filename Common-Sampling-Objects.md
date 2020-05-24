@@ -1,7 +1,6 @@
+In all cases, the sampling geometry can also be provided as part of the SensorML description, and as a sampling feature.
+
 # Profiles
-
-In all cases below, the profile shape can also be provided as part of the SensorML description.
-
 
 ## Fixed Vertical Profile
 
