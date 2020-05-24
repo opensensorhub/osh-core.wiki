@@ -16,7 +16,7 @@ In all cases below, the profile shape can also be provided as part of the Sensor
 
 * Output 2: Profile Data
   - Array of measured values
-  - Updated everytime a new profile is acquired
+  - Updated every time a new profile is acquired
 
 
 ## Mobile Vertical Profile (sounder on ship or ground vehicle)
@@ -32,7 +32,7 @@ In all cases below, the profile shape can also be provided as part of the Sensor
 * Output 2: Profile Data
   - Profile base location (lat/lon/alt)
   - Array of measured values
-  - Updated everytime a new profile is acquired
+  - Updated every time a new profile is acquired
 
 
 ## Fixed Rotating Profile
@@ -51,3 +51,13 @@ In all cases below, the profile shape can also be provided as part of the Sensor
   - Profile direction (azimuth/elevation)
   - Array of measured values
 
+
+# Sampling Curve
+
+* Output 1: Profile Shape
+  - Array of sample locations
+  - Only updated if instrument is moved or number/locations of samples is changed 
+
+* Output 2: Profile Data
+  - Array of measured values
+  - Updated every time a new profile is acquired
