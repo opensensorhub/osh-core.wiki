@@ -1,3 +1,8 @@
+# Profiles
+
+In all cases below, the profile shape can also be provided as part of the SensorML description.
+
+
 ## Fixed Vertical Profile
 
 * Examples
@@ -5,7 +10,6 @@
   - Oceanography profiler on moorings (CTD, ADCP)
 
 * Output 1: Profile Shape
-  - Can also be provided in SensorML description (i.e. not as output data)
   - Profile base location (lat/lon/alt)
   - Array of bin depths or altitudes
   - Only updated if instrument is moved or number/positions of bins is changed 
@@ -37,14 +41,13 @@
   - Doppler radar at fixed station (Nexrad)
 
 * Output 1: Profile Shape
-  - Timestamp
   - Profile base location (lat/lon/alt)
   - Array of bin radial distances
   - Only updated if equipment is moved or number/positions of bins is changed
   - May change if instrument has several modes 
 
 * Output 2: Profile Data
-  - Timestamp
   - Mode ID
   - Profile direction (azimuth/elevation)
   - Array of measured values
+
