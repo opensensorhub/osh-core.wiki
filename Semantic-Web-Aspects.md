@@ -26,7 +26,7 @@ The scope of these ontologies is the following:
 #### Transducer Response Properties
 These are called "System Properties" in SSN
 - Sensor response model characteristics (resolution, sensitivity, bias, non-linear characteristic curve, spectral response, etc.)
-- Sensor sampling model characteristics (sampling frequency, directional response, etc.)
+- Sampling characteristics (sampling frequency, sampling geometry, directional response, etc.)
 - Actuator response characteristics (command latency, etc.)
 
 #### System Properties
@@ -36,16 +36,23 @@ These are called "Operating Properties" in SSN
 - Operating ranges and conditions
 
 #### Assigned Properties
-(i.e. not measured in any way = typically resource level metadata)
+These are properties that are assigned by the equipment manufacturer, owner or operator and not measured.
 - Identifiers (serial number, model number, etc.)
 - Classifiers (sensor type, platform type, application, etc.)
 - Contact roles (manufacturer, operator, etc.)
 
 #### Data Properties
 
-data fields (array sizes and indexes, flags, sequence numbers, counters, etc.)data structures (trajectory, image, grid, coverage, profile, etc.)Property Qualifiersuncertainty (std error, etc.)
-statistical operators (mean, median, min/max, stddev, variance, temporal and spatial variants, etc.)frequency bandsObject Typesplatform typessensor typesactuator typesmaintenance event types
+data fields (array sizes and indexes, flags, sequence numbers, counters, etc.)data structures (trajectory, image, grid, coverage, profile, etc.)
 
-### Property Ontology
+#### Property Qualifiers
+- Uncertainty (std error, etc.)
+- Statistical operators (mean, median, min/max, stddev, variance, temporal and spatial variants, etc.)
+- Frequency bands
 
-The OSH property ontology defines 
+#### Object Types
+- System types
+- Platform types
+- Sensor types?
+- Actuator types?
+- Maintenance event types
