@@ -2,7 +2,7 @@
 
 All SWE data models (SWE Common, SensorML, O&M) and service models (SOS, SPS, STA) provide ways of linking to semantically defined concepts via URIs. These concepts are typically defined elsewhere on the web (e.g. in ontologies) and can be resolved to better understand their exact meaning.
 
-The OpenSensorHub team has created cross-domain ontologies that can be used directly with these standards, based on the work done by the W3C SOSA/SSN and QUDT working groups. The main objective of the OSH ontologies is to serve as a good cross-domain basis on which we can map domain specific ontologies, but still include many useful cross-domain properties. 
+The OpenSensorHub team has created cross-domain ontologies that can be used directly with these standards, based on the work done by the W3C SOSA/SSN and QUDT working groups. The main objective of the OSH ontologies is to serve as a good cross-domain basis on which we can map domain specific ontologies.
 
 ## Ontology Design
 
@@ -42,8 +42,8 @@ These are properties that are assigned by the equipment manufacturer, owner or o
 - Contact roles (manufacturer, operator, etc.)
 
 #### Data Properties
-
-data fields (array sizes and indexes, flags, sequence numbers, counters, etc.)data structures (trajectory, image, grid, coverage, profile, etc.)
+- Data fields (array sizes and indexes, flags, sequence numbers, counters, etc.)
+- Data structures (trajectory, image, grid, coverage, profile, etc.)
 
 #### Property Qualifiers
 - Uncertainty (std error, etc.)
