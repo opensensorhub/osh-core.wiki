@@ -10,9 +10,9 @@ We try to follow these design guidelines for our ontologies:
 
 - Have a textual definition for each term with good reference(s) to more complete write ups about the concept
 - Have meaningful IRIs (no URIs with opaque IDs)
-- Have its entries resolvable directly using URLs, and individually (don't use URL fragments with #)
+- Ensure entry IRIs are self-resolvable by using URLs (don't use URL fragments with #)
 - Have internal semantic relationships (skos)
-- Ideally have mappings to other well established ontologies
+- Maintain mappings to other well established ontologies
 
 ## Scope of the Ontologies
 
