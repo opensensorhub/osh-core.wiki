@@ -6,8 +6,7 @@ The admin API is composed of:
   - Loaded modules with filtering on module id, name, type, fulltext (GET + POST new config)
   - Installed modules (read-only)
   - Available modules from OSGi repo (read-only)
-  - Available networks (read-only)
-  - Discovery of network members (read-only)
+  - Users/Roles/Permissions
 
 - The following resources:
   - Module and its config (GET/PUT/DELETE)
