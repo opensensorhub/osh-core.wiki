@@ -7,7 +7,7 @@ The record is sent regularly (or irregularly depending on next heart beat) as a 
 - timestamp
 - output name
 - status code (ENABLED, DISABLED, INTERRUPTED, ENDED)
-- next heart-beat
+- next expected heart-beat timestamp
 - custom message string
 
 
