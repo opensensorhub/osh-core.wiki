@@ -7,7 +7,7 @@ The record is sent regularly (or irregularly depending on next heart beat) as a 
 - timestamp
 - output name
 - status code (ENABLED, DISABLED, INTERRUPTED, ENDED)
-- next expected heart-beat timestamp
+- next expected heart-beat timestamp (or special value if unknown, e.g. when source is turned-off)
 - custom message string
 
 The FOI of each record is the Datastream itself, corresponding to the output. So FOI ID = Datastream ID and we can reuse our generic obs database to store status.
