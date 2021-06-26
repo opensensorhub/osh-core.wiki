@@ -10,6 +10,8 @@ The record is sent regularly (or irregularly depending on next heart beat) as a 
 - next expected heart-beat timestamp
 - custom message string
 
+The FOI of each record is the Datastream itself, corresponding to the output. So FOI ID = Datastream ID and we can reuse our generic obs database to store status.
+
 
 ### MQTT Data Source
 
