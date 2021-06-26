@@ -41,4 +41,6 @@ Websocket also has a PING/PONG mechanism that can be used as a heartbeat.
 
 ### Data Sources with Redundant Connections
 
-The same datasource can sometimes connect via different types of connections with different protocols or networks. For example switching between 4G, satellite and WiFi can cause a disconnect/reconnect. How do we make sure the connect is reported after the disconnect so the latest status can be properly reported?
+The same datasource can sometimes connect via different types of connections with different protocols or networks. For example switching between 4G, satellite and WiFi.
+
+In most cases, the datasource will use one connection at a time, but switching between them can cause disconnect/connect events and can even lead to receiving duplicate messages temporarily. How do we make sure the connect is reported after the disconnect so the latest status can be properly reported?
