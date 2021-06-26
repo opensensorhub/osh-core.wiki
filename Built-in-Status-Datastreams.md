@@ -19,9 +19,9 @@ An MQTT source can rely on the protocol keep-alive timeout and PINGREQ to detect
 
 The status code should be set to:
 
-- INTERRUPTED when a PING hasn't been received before the keep-alive timeout
 - ENABLED when the client connects
 - DISABLED when the client disconnects cleanly
+- INTERRUPTED when a PING hasn't been received before the keep-alive timeout
 - (ENDED when the topic is closed but that cannot be done via MQTT)
 
 
@@ -29,9 +29,9 @@ The status code should be set to:
 
 Websocket also has a PING/PONG mechanism that can be used as a heartbeat.
 
-- INTERRUPTED when a message or PING hasn't been received before the timeout
 - ENABLED when the client connects
 - DISABLED when the client disconnects cleanly
+- INTERRUPTED when a message or PING hasn't been received before the timeout
 - (ENDED when the topic is closed but that cannot be done via WS)
 
 
