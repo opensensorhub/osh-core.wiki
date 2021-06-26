@@ -39,6 +39,6 @@ Websocket also has a PING/PONG mechanism that can be used as a heartbeat.
 - DISABLED when no POST requests received before timeout (how to set timeout?)
 
 
-### Sources connecting via redundant connections
+### Data Sources with Redundant Connections
 
-This types of connections can be made with different protocols or networks. For example switching between 4G, satellite and WiFi can cause a disconnect/reconnect. How do we make sure the connect is reported after the disconnect so the latest status can be properly reported?
+The same datasource can sometimes connect via different types of connections with different protocols or networks. For example switching between 4G, satellite and WiFi can cause a disconnect/reconnect. How do we make sure the connect is reported after the disconnect so the latest status can be properly reported?
