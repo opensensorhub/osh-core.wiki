@@ -22,7 +22,6 @@ The status code should be set to:
 - ENABLED when the client connects
 - DISABLED when the client disconnects cleanly
 - INTERRUPTED when a PING hasn't been received before the keep-alive timeout
-- (ENDED when the topic is closed but that cannot be done via MQTT)
 
 
 ### Websocket Data Source
@@ -32,11 +31,9 @@ Websocket also has a PING/PONG mechanism that can be used as a heartbeat.
 - ENABLED when the client connects
 - DISABLED when the client disconnects cleanly
 - INTERRUPTED when a message or PING hasn't been received before the timeout
-- (ENDED when the topic is closed but that cannot be done via WS)
 
 
 ### REST API POST requests like STA or SWAPI
 
 - ENABLED when the first POST is received
 - DISABLED when no POST requests received before timeout (how to set timeout?)
-- ENDED
