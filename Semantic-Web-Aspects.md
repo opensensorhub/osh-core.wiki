@@ -56,3 +56,12 @@ These are properties that are assigned by the equipment manufacturer, owner or o
 - Sensor types?
 - Actuator types?
 - Maintenance event types
+
+
+## Reference Ontologies and Vocabularies
+
+- OGC Definition Server - [SWE Definition Vocabulary](http://defs.opengis.net/vocprez/object?uri=http%3A//www.opengis.net/def/swe)
+- [W3C Semantic Sensor Network (SSN)](https://www.w3.org/TR/vocab-ssn)
+- [QUDT Quantity Kinds](http://www.qudt.org/doc/DOC_VOCAB-QUANTITY-KINDS.html)
+- [CF Parameters](https://mmisw.org/ont/cf/parameter) hosted on MMI server
+- Tried to use [DBPedia](https://lookup.dbpedia.org/) but terms URIs are somewhat unstable
