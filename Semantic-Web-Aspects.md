@@ -53,8 +53,8 @@ These are properties that are assigned by the equipment manufacturer, owner or o
 #### Object Types
 - System types
 - Platform types
-- Sensor types?
-- Actuator types?
+- Sensor types
+- Actuator types
 - Maintenance event types
 
 
