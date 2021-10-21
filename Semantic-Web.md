@@ -4,6 +4,7 @@ All SWE data models (SWE Common, SensorML, O&M) and service models (SOS, SPS, ST
 
 The OpenSensorHub team has created cross-domain ontologies that can be used directly with these standards, based on the work done by the W3C SOSA/SSN and QUDT working groups. The main objective of the OSH ontologies is to serve as a cross-domain basis on which we can map domain specific ontologies.
 
+
 ## Ontology Design
 
 We try to follow these design guidelines for our ontologies:
@@ -14,6 +15,7 @@ We try to follow these design guidelines for our ontologies:
 - Have internal semantic relationships (skos)
 - Maintain mappings to other well established ontologies
 
+
 ## Scope of the Ontologies
 
 The scope of these ontologies is the following:
@@ -23,17 +25,14 @@ The scope of these ontologies is the following:
 - Start from fundamental physical quantities, and add more specific properties
 - Only define properties that are used across several domains and avoid including things that are very specific (e.g. never add something as specific as some CF terms like "sea_surface_wave_directional_variance_spectral_density" but consider the generic concept of "spectral_density" as in scope).
 
-#### Transducer Response Properties
-These are called "System Properties" in SSN
+#### System Properties
 - Sensor response model characteristics (resolution, sensitivity, bias, non-linear characteristic curve, spectral response, etc.)
 - Sampling characteristics (sampling frequency, sampling geometry, directional response, etc.)
 - Actuator response characteristics (command latency, etc.)
-
-#### System Properties
-These are called "Operating Properties" in SSN
 - Mechanical characteristics
 - Electrical characteristics
 - Operating ranges and conditions
+These are typically instanceof the the "SystemCapability" and "SystemProperty" classes defined in SSN
 
 #### Assigned Properties
 These are properties that are assigned by the equipment manufacturer, owner or operator and not measured.
@@ -57,11 +56,20 @@ These are properties that are assigned by the equipment manufacturer, owner or o
 - Actuator types
 - Maintenance event types
 
-
 ## Reference Ontologies and Vocabularies
 
 - OGC Definition Server - [SWE Definition Vocabulary](http://defs.opengis.net/vocprez/object?uri=http%3A//www.opengis.net/def/swe)
 - [W3C Semantic Sensor Network (SSN)](https://www.w3.org/TR/vocab-ssn)
 - [QUDT Quantity Kinds](http://www.qudt.org/doc/DOC_VOCAB-QUANTITY-KINDS.html)
 - [CF Parameters](https://mmisw.org/ont/cf/parameter) hosted on MMI server
-- Tried to use [DBPedia](https://lookup.dbpedia.org/) but terms URIs are somewhat unstable
+- Tried to use [DBPedia](https://lookup.dbpedia.org) but terms URIs are somewhat unstable
+
+
+## Process
+
+Whenever a new sensor driver requires URIs for concepts that are not already in one of ontology, we should do one of the following:
+- If a new concept needs to be added to one of the ontologies hosted @ https://github.com/opensensorhub/swe-ontologies, create an issue on that repo (Issue template to be added)
+- If the driver is based on a domain standard (e.g. CSM, MISB, ISA...), a new ontology can be created to define terms that are specific to that standard (after sorting the ones that can be covered with existing ontologies)
+- Java helpers can then be created to 
+
+
