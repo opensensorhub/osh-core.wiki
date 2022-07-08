@@ -81,4 +81,6 @@ When developing a new driver or a new SensorML document:
 - If a new concept needs to be added to one of the ontologies hosted @ https://github.com/opensensorhub/swe-ontologies, create an issue on that repo (Issue template to be added). If the new concept fits within the scope of a more general ontology like QUDT, we will also submit the new entry to them.
 - If the driver is based on a domain standard (e.g. CSM, MISB, ISA...), a new ontology can be created to define terms that are specific to that standard (after sorting the ones that can be covered by existing ontologies)
 
+4. While waiting for a new concept/property to be properly registered, always use the temporary namespace `TBD`.
+
 
