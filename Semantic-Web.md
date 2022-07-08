@@ -103,6 +103,7 @@ An alternative would be to do the composition at the instance level, using the S
 - the feature of interest?
 - the statistical operator or uncertainty measure applied to it
 - the frequency band (acoustic or electromagnetic)
+- chemical or biological species (applies to counts, concentrations, etc.)
 - other qualifiers?
 
 We would also need to come up with a syntax to search for combinations as well.
