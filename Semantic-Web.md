@@ -94,7 +94,7 @@ Many properties can be defined by combining a base quantity and one or more qual
 - `speed accuracy` is a combination of `speed` and an uncertainty qualifier `accuracy`
 - etc.
 
-Some ontologies combine several of these concepts to form new URIs but the number of combinations is so large that they would be hard to maintain. On the other hand, having only general concepts such as `temperature` is insufficient to define a property precisely.
+Some ontologies combine several of these concepts to form new URIs. In theory, we could first query the ontology to discover all flavors of a particular base property and then query OSH for these. However, the number of combinations is so large that I think such ontologies would be hard to create and maintain anyway. On the other hand, having only general concepts such as `temperature` is insufficient to define a property precisely.
 
 An alternative would be to do the composition at the instance level, using the SWE Common language. Each SWE Common component would thus be able to combine:
 
