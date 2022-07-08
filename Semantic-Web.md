@@ -84,3 +84,32 @@ When developing a new driver or a new SensorML document:
 4. While waiting for a new concept/property to be properly registered, always use the temporary namespace `TBD`.
 
 
+## Current Issues
+
+### Composed Properties
+
+Many properties can be defined by combining a base quantity and one or more qualifier, like in the following examples:
+- `sea surface temperature` is a combination of `temperature` and a feature of interest `sea surface`
+- `average temperature` is a combination of `temperature` and a statistical operator `temporal average`
+- `speed accuracy` is a combination of `speed` and an uncertainty qualifier `accuracy`
+- etc.
+
+Some ontologies combine several of these concepts to form new URIs but the number of combinations is so large that they would be hard to maintain. On the other hand, having only general concepts such as `temperature` is insufficient to define a property precisely.
+
+An alternative would be to do the composition at the instance level, using the SWE Common language. Each SWE Common component would thus be able to combine:
+
+- the base property (e.g. physical quantity)
+- the medium
+- the feature of interest?
+- the statistical operator or uncertainty measure applied to it
+
+We would also need to come up with a syntax to search for combinations as well.
+
+For example, instead of searching for:
+`http://mmisw.org/ont/cf/parameter/air_pressure_at_cloud_base`
+
+One could search for:
+`https://qudt.org/vocab/quantitykind/Temperature+http://sweetontology.net/phenAtmoCloud/Cloud`
+or
+`https://qudt.org/vocab/quantitykind/Temperature+http://sweetontology.net/realm/Atmosphere`
+
