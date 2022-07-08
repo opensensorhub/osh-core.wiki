@@ -73,8 +73,8 @@ When developing a new driver or a new SensorML document:
 
 2. Look for exact matches in existing ontologies:
    - QUDT for basic physical quantities
-   - cf. standard names for weather/climate quantities
-   - w3c ssn for general system capabilities and characteristics
+   - CF. standard names for weather/climate quantities
+   - W3C SSN for general system capabilities and characteristics
    - sensorml.com for more specific geopositioning quantities and other
 
 3. For concepts that are not already in one of these ontologies (or another well known ontology we decide to use), we should do one of the following:
