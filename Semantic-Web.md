@@ -67,9 +67,18 @@ These are properties that are assigned by the equipment manufacturer, owner or o
 
 ## Process
 
-Whenever a new sensor driver requires URIs for concepts that are not already in one of ontology, we should do one of the following:
-- If a new concept needs to be added to one of the ontologies hosted @ https://github.com/opensensorhub/swe-ontologies, create an issue on that repo (Issue template to be added)
-- If the driver is based on a domain standard (e.g. CSM, MISB, ISA...), a new ontology can be created to define terms that are specific to that standard (after sorting the ones that can be covered with existing ontologies)
-- Java helpers can then be created to 
+When developing a new driver or a new SensorML document:
+
+1. List all properties that are either observed and controlled by the system/platform/sensor/actuator
+
+2. Look for exact matches in existing ontologies:
+   - QUDT for basic physical quantities
+   - cf. standard names for weather/climate quantities
+   - w3c ssn for general system capabilities and characteristics
+   - sensorml.com for more specific geopositioning quantities and other
+
+3. For concepts that are not already in one of these ontologies (or another well known ontology we decide to use), we should do one of the following:
+- If a new concept needs to be added to one of the ontologies hosted @ https://github.com/opensensorhub/swe-ontologies, create an issue on that repo (Issue template to be added). If the new concept fits within the scope of a more general ontology like QUDT, we will also submit the new entry to them.
+- If the driver is based on a domain standard (e.g. CSM, MISB, ISA...), a new ontology can be created to define terms that are specific to that standard (after sorting the ones that can be covered by existing ontologies)
 
 
