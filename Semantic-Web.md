@@ -69,13 +69,13 @@ These are properties that are assigned by the equipment manufacturer, owner or o
 
 When developing a new driver or a new SensorML document:
 
-1. List all properties that are either observed and controlled by the system/platform/sensor/actuator
+1. List all properties that are either observed or controlled by the system, as well as all system characteristics and capabilities.
 
 2. Look for exact matches in existing ontologies:
    - QUDT for basic physical quantities
-   - CF. standard names for weather/climate quantities
+   - CF. standard names for weather/climate properties
    - W3C SSN for general system capabilities and characteristics
-   - sensorml.com for more specific geopositioning quantities and other
+   - sensorml.com for more specific geopositioning properties and other
 
 3. For concepts that are not already in one of these ontologies (or another well known ontology we decide to use), we should do one of the following:
 - If a new concept needs to be added to one of the ontologies hosted @ https://github.com/opensensorhub/swe-ontologies, create an issue on that repo (Issue template to be added). If the new concept fits within the scope of a more general ontology like QUDT, we will also submit the new entry to them.
