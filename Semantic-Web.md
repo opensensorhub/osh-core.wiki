@@ -97,9 +97,9 @@ For example, we have different URIs representing location:
 
 Different solutions are possible:
 
-1. Use [Composed Properties](#composed_properties) using more generic definition URIs with qualifiers, at the instance level.
+1. Use [Composed Properties](#composed-properties) using more generic definition URIs with qualifiers, at the instance level.
 2. Call the ontology (i.e. using SPARQL) before calling the API to figure things out
-3. [Make the API implementation smarter](#smarter_api).
+3. [Make the API implementation smarter](#smarter-api).
 
 These solutions are discussed in more details below.
 
