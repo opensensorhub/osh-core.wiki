@@ -138,3 +138,11 @@ Since the different qualifiers are provided at the instance level, the API does 
 
 
 ### Smarter API
+
+The "Connected Systems API" implementation could resolve the different URI variants automatically if it has knowledge of the relationships between properties.
+
+In its simplest form, the idea would be to retrieve results that are matching subclasses of the specified property. For example, querying for `Location` would retrieve datastreams that have `SensorLocation`, `PlatformLocation` and `TargetLocation` because there exists a "skos:broader/narrower" relationship between these concepts.
+
+There are several ways to implement this:
+1. Resolve things dynamically by calling the ontology(ies) everytime to resolve what URIs are subclasses of a property.
+2. Fetch the relevant ontology entries when a concept is first used by one of the registered system/datastream, building a local cache of the ones used in the sensorhub, so further queries can be run locally much more efficiently. Cache could also be refreshed regularly or on-demand.
