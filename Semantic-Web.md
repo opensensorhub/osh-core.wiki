@@ -97,9 +97,9 @@ For example, we have different URIs representing location:
 
 Different solutions are possible:
 
-1. Use [Composed Properties] using more generic definition URIs with qualifiers, at the instance level.
+1. Use <Composed Properties> using more generic definition URIs with qualifiers, at the instance level.
 2. Call the ontology (i.e. using SPARQL) before calling the API to figure things out
-3. [Make the API implementation smarter].
+3. <Make the API implementation smarter>.
 
 These solutions are discussed in more details below.
 
@@ -133,4 +133,6 @@ One could search for:
 `https://qudt.org/vocab/quantitykind/Temperature+http://sweetontology.net/phenAtmoCloud/Cloud`
 or
 `https://qudt.org/vocab/quantitykind/Temperature+http://sweetontology.net/realm/Atmosphere`
+
+Since the different qualifiers are provided at the instance level, the API does not need to resolve the URIs with the ontology to understand the associations between them.
 
