@@ -88,12 +88,21 @@ When developing a new driver or a new SensorML document:
 
 ### Property Variants
 
-It is sometimes hard to know what definition URI to query the API because there can be many different variants.
+It is sometimes hard to know what definition URI to use to query the API because there can be many different variants.
 For example, we have different URIs representing location:
 - `http://sensorml.com/ont/swe/property/Location`
 - `http://www.opengis.net/def/property/OGC/0/SensorLocation`
 - `http://www.opengis.net/def/property/OGC/0/PlatformLocation`
 - `http://sensorml.com/ont/swe/property/TargetLocation`
+
+Different solutions are possible:
+
+1. Use [Composed Properties] using more generic definition URIs with qualifiers, at the instance level.
+2. Call the ontology (i.e. using SPARQL) before calling the API to figure things out
+3. [Make the API implementation smarter].
+
+These solutions are discussed in more details below.
+
 
 ### Composed Properties
 
