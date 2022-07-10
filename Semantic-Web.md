@@ -86,6 +86,15 @@ When developing a new driver or a new SensorML document:
 
 ## Current Issues
 
+### Property Variants
+
+It is sometimes hard to know what definition URI to query the API because there can be many different variants.
+For example, we have different URIs representing location:
+- `http://sensorml.com/ont/swe/property/Location`
+- `http://www.opengis.net/def/property/OGC/0/SensorLocation`
+- `http://www.opengis.net/def/property/OGC/0/PlatformLocation`
+- `http://sensorml.com/ont/swe/property/TargetLocation`
+
 ### Composed Properties
 
 Many properties can be defined by combining a base quantity and one or more qualifier, like in the following examples:
