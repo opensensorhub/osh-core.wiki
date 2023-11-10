@@ -41,9 +41,7 @@ Java HotSpot(TM) Client VM (build 25.231-b11, mixed mode, sharing)
 > ./gradlew build -x test
 
 ### Verify Build
-* A successful build will generate the build subdirectory
-* The build will contain subdir distributions
-* The zip file is the build target
+A successful build will generate the build subdirectory. The build will contain subdir distributions. The zip file is the build target.
 
 ### Deploying OpenSensorHub
 1. Unzip the build target
@@ -66,3 +64,6 @@ Open a web browser and navigate to:
 
 * Default username: admin
 * Default password: admin
+
+![1](https://github.com/opensensorhub/osh-core/assets/135364586/c3125bfa-7c46-4df4-ae77-16f82a1b7341)
+![2](https://github.com/opensensorhub/osh-core/assets/135364586/b2d7b2a0-5b34-4168-a9a8-d3a4a03fcca2)
